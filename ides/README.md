@@ -8,7 +8,7 @@ Each product page starts with released versions, followed by every other API cha
 | --- | --- | --- | --- | --- | --- |
 | [Air](AIR.md) | `AIR` | 78/78 | 78/78 | 0 | 0 |
 | [AppCode](AC.md) | `AC` | 185/185 | 185/185 | 207 | 0 |
-| [CLion](CL.md) | `CL` | 384/384 | 384/384 | 116 | 0 |
+| [CLion](CL.md) | `CL` | 386/386 | 384/386 | 116 | 0 |
 | [CLion Nova](CLN.md) | `CLN` | 14/14 | 14/14 | 0 | 0 |
 | [DataGrip](DG.md) | `DG` | 402/402 | 399/402 | 86 | 3 |
 | [Datalore](DL.md) | `DL` | 0/0 | 0/0 | 2 | 0 |
@@ -23,7 +23,7 @@ Each product page starts with released versions, followed by every other API cha
 | [MPS IntelliJ IDEA plugin](MPSIIP.md) | `MPSIIP` | 0/0 | 0/0 | 198 | 0 |
 | [PhpStorm](PS.md) | `PS` | 691/691 | 689/691 | 165 | 2 |
 | [PhpStorm Light](PSL.md) | `PSL` | 12/12 | 12/12 | 0 | 0 |
-| [PyCharm](PCP.md) | `PCP` | 621/621 | 620/621 | 239 | 1 |
+| [PyCharm](PCP.md) | `PCP` | 623/623 | 622/623 | 239 | 1 |
 | [PyCharm Community Edition](PCC.md) | `PCC` | 464/464 | 464/464 | 232 | 0 |
 | [ReSharper for Visual Studio Code](VSCRS.md) | `VSCRS` | 0/0 | 0/0 | 60 | 0 |
 | [Rider](RD.md) | `RD` | 469/469 | 469/469 | 71 | 0 |

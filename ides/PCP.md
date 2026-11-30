@@ -326,8 +326,10 @@
 
 | Version | Build version | Installer type | Installer SHA256 | Application SHA256 | Release date |
 | --- | --- | --- | --- | --- | --- |
-| 2026.3.1 <sub>rc</sub> | 263.8311.32 | `macM1` | `b8b61131d858184234d468fda821c2050ca40a2f0902659bbdf241170f42745a` | `889e916ed31507541ac7a8bf33914636045f3fb4309cd790760261aad60c51d0` | 2026-11-20 |
-| 2026.3.1 <sub>rc</sub> | 263.8311.32 | `mac` | `6250deb42c9723fd48300ca9ef9f7db32a287b14885acc5d2c6cf843895d6a7b` | `a5b0d4456a28631bbbe282cf6dded07dacd13092ff93f06cdfd3f85a18887a8c` | 2026-11-20 |
+| **2026.3.1** <sub>rc</sub> | **263.8311.121** | `macM1` | `7ae50565899b04f986f1ad5bdcac4465f028b2b90b63e0466432696d1eec0b37` | `e693a2e2c98b90d58fbd0910be1aab350f884a13a126dbdfebb37f588aae45ed` | 2026-11-30 |
+| **2026.3.1** <sub>rc</sub> | **263.8311.121** | `mac` | `35d67e74ea54ab6a8633ef36268e5635cf7c81846ed96c5f0507c9c0338eeca6` | `a6586031fded0584b1403016a69450ea00f8ac65382ff834a723123403623842` | 2026-11-30 |
+| **2026.3.1** <sub>rc</sub> | **263.8311.32** | `macM1` | `b8b61131d858184234d468fda821c2050ca40a2f0902659bbdf241170f42745a` | `889e916ed31507541ac7a8bf33914636045f3fb4309cd790760261aad60c51d0` | 2026-11-20 |
+| **2026.3.1** <sub>rc</sub> | **263.8311.32** | `mac` | `6250deb42c9723fd48300ca9ef9f7db32a287b14885acc5d2c6cf843895d6a7b` | `a5b0d4456a28631bbbe282cf6dded07dacd13092ff93f06cdfd3f85a18887a8c` | 2026-11-20 |
 | 2026.3 <sub>rc</sub> | 263.7307.101 | `macM1` | `67f0898e438498b3e0e49ea1aa4f7bcaf4601dd30fb10135f781b9171ffef5f3` | `c1444ff12dc66827c309fee16f46ea86ad0f101f14fd9330ca5a3985ec88d8bf` | 2026-10-30 |
 | 2026.3 <sub>rc</sub> | 263.7307.101 | `mac` | `9a796cc8b09bae09ddb79d267ae2d53a72e230c960415f6a6536638322eb29d6` | `49a38d88549a05b4f7b4dd4d3e364e5b72456ec5229658f41539414d84a6f1f5` | 2026-10-30 |
 | **2026.3** <sub>eap</sub> | **263.7307.50** | `macM1` | `02e834abb0dae74e87ad59004a12d1d3096214e4c9b3dd6423d74144c185b149` | `51528b966124436acf9ff1b55d0984e8120e697939d0c9302300174f74b79f34` | 2026-10-23 |
@@ -631,7 +633,7 @@
 
 Product: **PyCharm** (`PCP`). [Machine-readable history](../data/PCP.json).
 
-Installer hashes: **621/621**; application hashes: **620/621**; not advertised: **239**; quarantined: **1**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **623/623**; application hashes: **622/623**; not advertised: **239**; quarantined: **1**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 
