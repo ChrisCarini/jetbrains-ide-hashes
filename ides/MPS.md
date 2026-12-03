@@ -1,12 +1,17 @@
 | Version | Build version | Installer type | Installer SHA256 | Application SHA256 | Release date |
 | --- | --- | --- | --- | --- | --- |
+| 2026.2.1 | 262.12573.776 | `macM1` | `f4252c4d278c9c8e8eea0c0f57fbe42b8d6de559ac2aaa301c0c7d6ad53fa160` | Unavailable (see collection notes) | 2026-12-02 |
 | 2026.2 | 262.11879.701 | `macM1` | `3bd01adf7cf04c51e6b3478a7f1370af7df511012ed7b87902755ad0e2806cc5` | Unavailable (see collection notes) | 2026-11-09 |
+| 2026.1.3 | 261.27258.1247 | `macM1` | `cd1f3eaeb0bf1ebcb191c24e135c80aaff2f3b8a92787323bd81ae53e5a50bdb` | Unavailable (see collection notes) | 2026-12-02 |
+| 2026.1.3 | 261.27258.1247 | `mac` | `079da2b5dce46116e3c5e8825d588ed9335cf24f662f4e44b7f51ed4dbdaa994` | Unavailable (see collection notes) | 2026-12-02 |
 | 2026.1.2 | 261.27258.1085 | `macM1` | `d3097f8397da7e6409e01eaa5760d4f800440aaf90ac591fddf5d8ab0dcb79a7` | Unavailable (see collection notes) | 2026-10-30 |
 | 2026.1.2 | 261.27258.1085 | `mac` | `5eaecbe04607409a2a467346c5c18b814119c6bb28236d6ebdcef5d3cc283dcd` | Unavailable (see collection notes) | 2026-10-30 |
 | 2026.1.1 | 261.25134.877 | `macM1` | `b9170dce0b47f55513ced9f81614064043ead0a5eef52aaf9487cf04fbd78c9b` | Unavailable (see collection notes) | 2026-09-16 |
 | 2026.1.1 | 261.25134.877 | `mac` | `817e93a2a9637802efdb3a24fa8dfee06345c13f40466c74a51a376bcfe3aae2` | Unavailable (see collection notes) | 2026-09-16 |
 | 2026.1 | 261.25134.779 | `macM1` | `e55b4f4b6ebfbc229afa67c30102a077dc7903e0aabf7f4acfed842a482e97e2` | Unavailable (see collection notes) | 2026-07-14 |
 | 2026.1 | 261.25134.779 | `mac` | `04564d1e81a3efee030ec12a2f9c7b25f5a057dd77df0fd6f9ed68c29cec2710` | Unavailable (see collection notes) | 2026-07-14 |
+| 2025.3.4 | 253.33813.557 | `macM1` | `1b54d3a65e61ea4dec4583e521162c5129b78ef77a1ed01e582b420e5446d42c` | Unavailable (see collection notes) | 2026-12-02 |
+| 2025.3.4 | 253.33813.557 | `mac` | `0f4bb10174ae4894b0524f009634c0e50dba35cb0a7d2a16270ff7304fb16c21` | Unavailable (see collection notes) | 2026-12-02 |
 | 2025.3.3 | 253.33813.547 | `macM1` | `fae4559acce0baab24390f89cc0e2b8546b854e93c4396a917d3b932f08d3e3d` | Unavailable (see collection notes) | 2026-10-30 |
 | 2025.3.3 | 253.33813.547 | `mac` | `5285500322ec4e9bdbebae5fb298f072088d7421eab408b26b9613c5ca68c78d` | Unavailable (see collection notes) | 2026-10-30 |
 | 2025.3.2 | 253.29346.541 | `macM1` | `7cde50cef01d52f2c883f6af79e7cb7af079841eed4e867247913323491a8067` | Unavailable (see collection notes) | 2026-09-16 |
@@ -15,6 +20,8 @@
 | 2025.3.1 | 253.29346.537 | `mac` | `69264b3306addf5625edbd4b224e5d041aa77071ebf828a9d563d98688d02db1` | Unavailable (see collection notes) | 2026-07-24 |
 | 2025.3 | 253.28294.432 | `macM1` | `dc79c41ce851448f4862306173914eee1e63e230410ed65356498efd2d5f0444` | Unavailable (see collection notes) | 2025-12-16 |
 | 2025.3 | 253.28294.432 | `mac` | `c216008ca905efd9ab9271df9599ef38ecb66cba2c61482e7a56434ae3eddee6` | Unavailable (see collection notes) | 2025-12-16 |
+| 2025.2.6 | 252.28539.687 | `macM1` | `0a3bd5cbd3e477fc34504be1ba51b479969d15a10916da9d8c9482e876e2a567` | Unavailable (see collection notes) | 2026-12-02 |
+| 2025.2.6 | 252.28539.687 | `mac` | `b15ad445a7fb8ea756cd08e7be4727cea7a5d1544231d8f46e76dd84877e61e5` | Unavailable (see collection notes) | 2026-12-02 |
 | 2025.2.5 | 252.28539.674 | `macM1` | `9f9dd0592c306649388c53664e2443c86b215633842b56cb006412f1be68d95c` | Unavailable (see collection notes) | 2026-10-30 |
 | 2025.2.5 | 252.28539.674 | `mac` | `9a041da0dd474dd2c7ad5c0bede31efb357b84e541919c0c290b31607450b92b` | Unavailable (see collection notes) | 2026-10-30 |
 | 2025.2.4 | 252.28539.667 | `macM1` | `c54bad3d94d0646451779c9dafd417f49f23cc07d911136e3cbdd18697f3bb39` | Unavailable (see collection notes) | 2026-09-16 |
@@ -27,6 +34,8 @@
 | 2025.2.1 | 252.26199.587 | `mac` | `e0b2644918ffe76b10001fc7904a58b2ec88cda2d317b10508d3bac784a490b2` | Unavailable (see collection notes) | 2025-10-12 |
 | 2025.2 | 252.23892.529 | `macM1` | `5f1822a639b199ec3c2ca7f2352277bfc1727e4e46976bdab71fabf7fe62a280` | Unavailable (see collection notes) | 2025-09-09 |
 | 2025.2 | 252.23892.529 | `mac` | `7fd49bfac7e9150e2827d7c6b9f1ad24405963b50efa948492e3ec3202b0ac84` | Unavailable (see collection notes) | 2025-09-09 |
+| 2025.1.6 | 251.29188.823 | `macM1` | `202b97b9673d9ce3b69e62cf084663f73df844b6eeb4b330e8c711b7568896f5` | Unavailable (see collection notes) | 2026-12-02 |
+| 2025.1.6 | 251.29188.823 | `mac` | `df11d16ed1efdb17a731f046373041ef09233ea332838c04ac584160ae93bd1a` | Unavailable (see collection notes) | 2026-12-02 |
 | 2025.1.5 | 251.29188.797 | `macM1` | `32b85f6503c3bfb4b88a06f447ee9012b8cbea744f0252e77d08ff5bd75053a2` | Unavailable (see collection notes) | 2026-10-30 |
 | 2025.1.5 | 251.29188.797 | `mac` | `18194dc7fbd405fe5557e7157094f2beef897fe8c447b9b9caeef2b8939a3b83` | Unavailable (see collection notes) | 2026-10-30 |
 | 2025.1.4 | 251.28774.766 | `macM1` | `47afa7b7fc6c7a82b5e64f2d1725de29a965aca340d9a149cd1248c7b4b99298` | Unavailable (see collection notes) | 2026-09-16 |
@@ -285,7 +294,7 @@
 
 Product: **MPS** (`MPS`). [Machine-readable history](../data/MPS.json).
 
-Installer hashes: **275/275**; application hashes: **0/275**; not advertised: **233**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **284/284**; application hashes: **0/284**; not advertised: **234**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 
@@ -387,10 +396,13 @@ These releases omitted the `downloads` field or had an empty `downloads` object 
 
 ### Collection errors
 
+- 2026.2.1 / 262.12573.776 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2026.2-RC2 / 262.11879.672 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2026.2-RC1 / 262.10968.569 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2026.2-EAP1 / 262.9437.166 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2026.2 / 262.11879.701 / `macM1` (application; 0/5 identical failures): Invalid application metadata: Invalid file
+- 2026.1.3 / 261.27258.1247 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
+- 2026.1.3 / 261.27258.1247 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2026.1.2 / 261.27258.1085 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2026.1.2 / 261.27258.1085 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2026.1.1 / 261.25134.877 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
@@ -401,6 +413,8 @@ These releases omitted the `downloads` field or had an empty `downloads` object 
 - 2026.1-EAP1 / 261.23567.257 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2026.1 / 261.25134.779 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2026.1 / 261.25134.779 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
+- 2025.3.4 / 253.33813.557 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
+- 2025.3.4 / 253.33813.557 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2025.3.3 / 253.33813.547 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2025.3.3 / 253.33813.547 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2025.3.2 / 253.29346.541 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
@@ -415,6 +429,8 @@ These releases omitted the `downloads` field or had an empty `downloads` object 
 - 2025.3-EAP1 / 253.27864.84 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2025.3 / 253.28294.432 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2025.3 / 253.28294.432 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
+- 2025.2.6 / 252.28539.687 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
+- 2025.2.6 / 252.28539.687 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2025.2.5 / 252.28539.674 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2025.2.5 / 252.28539.674 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2025.2.4 / 252.28539.667 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
@@ -433,6 +449,8 @@ These releases omitted the `downloads` field or had an empty `downloads` object 
 - 2025.2-EAP1 / 252.18003.138 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2025.2 / 252.23892.529 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2025.2 / 252.23892.529 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
+- 2025.1.6 / 251.29188.823 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
+- 2025.1.6 / 251.29188.823 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2025.1.5 / 251.29188.797 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2025.1.5 / 251.29188.797 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2025.1.4 / 251.28774.766 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
@@ -595,7 +613,7 @@ These releases omitted the `downloads` field or had an empty `downloads` object 
 - 2021.1 / 211.7142.1222 / `mac` (application; 0/5 identical failures): Invalid application metadata: Invalid file
 - 2020.3.6 / 203.8084.3437 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2020.3.6 / 203.8084.3437 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
-- 2020.3.5 / 203.8084.3348 / `macM1` (application; 0/5 identical failures): Invalid application metadata: Invalid file
+- 2020.3.5 / 203.8084.3348 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2020.3.5 / 203.8084.3348 / `mac` (application; 0/5 identical failures): Invalid application metadata: Invalid file
 - 2020.3.4 / 203.8084.1447 / `macM1` (application; 0/5 identical failures): Invalid application metadata: Invalid file
 - 2020.3.4 / 203.8084.1447 / `mac` (application; 0/5 identical failures): Invalid application metadata: Invalid file

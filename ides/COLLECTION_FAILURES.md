@@ -1,6 +1,6 @@
 # Collection failures
 
-**10 quarantined; 275 retrying.** Generated from the saved JSON histories, not just the latest workflow run.
+**10 quarantined; 284 retrying.** Generated from the saved JSON histories, not just the latest workflow run.
 
 After **5 consecutive identical collection failures**, an unchanged record is quarantined: its missing hashes remain unavailable, but it no longer keeps collection jobs queued. Errors are not evidence of a verified artifact. Changed metadata or a new installer checksum can create fresh work. Quarantined checksum failures can also recover through a successful lightweight checksum probe; failed or budget-limited probes do not requeue quarantined records.
 
@@ -41,10 +41,13 @@ To explicitly retry one product, run `python -m jetbrains_hashes sync --product 
 
 | Version | API build | Channel | Installer type | Installer SHA256 | State | Identical failures | Last result / attempt (UTC) | Stage and reason |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026.2.1 | 262.12573.776 | release | `macM1` | `f4252c4d278c9c8e8eea0c0f57fbe42b8d6de559ac2aaa301c0c7d6ad53fa160` | Retrying | 1/5 | 2026-12-03T07:49:22.705291+00:00 | application: Invalid application metadata: Invalid file |
 | 2026.2-RC2 | 262.11879.672 | eap | `macM1` | `d5e23bea45087d907c397019782b160f2b4f0772bd40f2f004ff5f1be5411287` | Retrying | 1/5 | 2026-11-10T20:55:19.739853+00:00 | application: Invalid application metadata: Invalid file |
 | 2026.2-RC1 | 262.10968.569 | eap | `macM1` | `d6722c2b87eaa339381fcd3dd0b3f24e223002b1332f24e8bf5a4f0708dd8c3d` | Retrying | 1/5 | 2026-11-11T04:19:59.606463+00:00 | application: Invalid application metadata: Invalid file |
 | 2026.2-EAP1 | 262.9437.166 | eap | `macM1` | `a2d8254edfc93db8cad9adf4db8b0a47d1cb7240965d449115616e6868c453a5` | Retrying | 1/5 | 2026-11-11T14:38:49.648217+00:00 | application: Invalid application metadata: Invalid file |
 | 2026.2 | 262.11879.701 | release | `macM1` | `3bd01adf7cf04c51e6b3478a7f1370af7df511012ed7b87902755ad0e2806cc5` | Retrying | 0/5 | 2026-11-09T15:59:01.452119+00:00 | application: Invalid application metadata: Invalid file |
+| 2026.1.3 | 261.27258.1247 | release | `macM1` | `cd1f3eaeb0bf1ebcb191c24e135c80aaff2f3b8a92787323bd81ae53e5a50bdb` | Retrying | 1/5 | 2026-12-03T07:49:46.283469+00:00 | application: Invalid application metadata: Invalid file |
+| 2026.1.3 | 261.27258.1247 | release | `mac` | `079da2b5dce46116e3c5e8825d588ed9335cf24f662f4e44b7f51ed4dbdaa994` | Retrying | 1/5 | 2026-12-03T07:50:10.436820+00:00 | application: Invalid application metadata: Invalid file |
 | 2026.1.2 | 261.27258.1085 | release | `macM1` | `d3097f8397da7e6409e01eaa5760d4f800440aaf90ac591fddf5d8ab0dcb79a7` | Retrying | 1/5 | 2026-11-10T20:55:29.380848+00:00 | application: Invalid application metadata: Invalid file |
 | 2026.1.2 | 261.27258.1085 | release | `mac` | `5eaecbe04607409a2a467346c5c18b814119c6bb28236d6ebdcef5d3cc283dcd` | Retrying | 1/5 | 2026-11-10T20:55:36.373457+00:00 | application: Invalid application metadata: Invalid file |
 | 2026.1.1 | 261.25134.877 | release | `macM1` | `b9170dce0b47f55513ced9f81614064043ead0a5eef52aaf9487cf04fbd78c9b` | Retrying | 1/5 | 2026-11-11T04:20:40.833243+00:00 | application: Invalid application metadata: Invalid file |
@@ -55,6 +58,8 @@ To explicitly retry one product, run `python -m jetbrains_hashes sync --product 
 | 2026.1-EAP1 | 261.23567.257 | eap | `mac` | `0a7beaceac60ade9db7a5a3023b553f5277dbdf33f2c2b248f34310d620ce96a` | Retrying | 1/5 | 2026-11-12T16:03:14.718461+00:00 | application: Invalid application metadata: Invalid file |
 | 2026.1 | 261.25134.779 | release | `macM1` | `e55b4f4b6ebfbc229afa67c30102a077dc7903e0aabf7f4acfed842a482e97e2` | Retrying | 1/5 | 2026-11-12T16:00:03.030387+00:00 | application: Invalid application metadata: Invalid file |
 | 2026.1 | 261.25134.779 | release | `mac` | `04564d1e81a3efee030ec12a2f9c7b25f5a057dd77df0fd6f9ed68c29cec2710` | Retrying | 1/5 | 2026-11-12T16:00:41.703914+00:00 | application: Invalid application metadata: Invalid file |
+| 2025.3.4 | 253.33813.557 | release | `macM1` | `1b54d3a65e61ea4dec4583e521162c5129b78ef77a1ed01e582b420e5446d42c` | Retrying | 1/5 | 2026-12-03T07:50:34.351246+00:00 | application: Invalid application metadata: Invalid file |
+| 2025.3.4 | 253.33813.557 | release | `mac` | `0f4bb10174ae4894b0524f009634c0e50dba35cb0a7d2a16270ff7304fb16c21` | Retrying | 1/5 | 2026-12-03T07:50:59.358405+00:00 | application: Invalid application metadata: Invalid file |
 | 2025.3.3 | 253.33813.547 | release | `macM1` | `fae4559acce0baab24390f89cc0e2b8546b854e93c4396a917d3b932f08d3e3d` | Retrying | 1/5 | 2026-11-11T04:16:00.604136+00:00 | application: Invalid application metadata: Invalid file |
 | 2025.3.3 | 253.33813.547 | release | `mac` | `5285500322ec4e9bdbebae5fb298f072088d7421eab408b26b9613c5ca68c78d` | Retrying | 1/5 | 2026-11-11T04:16:53.927502+00:00 | application: Invalid application metadata: Invalid file |
 | 2025.3.2 | 253.29346.541 | release | `macM1` | `7cde50cef01d52f2c883f6af79e7cb7af079841eed4e867247913323491a8067` | Retrying | 1/5 | 2026-11-11T04:22:10.419233+00:00 | application: Invalid application metadata: Invalid file |
@@ -69,6 +74,8 @@ To explicitly retry one product, run `python -m jetbrains_hashes sync --product 
 | 2025.3-EAP1 | 253.27864.84 | eap | `mac` | `78ba6aa4112e5bf41aa6b33befc4a8599dfe02d2c803deea98967e5985f49f8b` | Retrying | 1/5 | 2026-11-15T14:09:07.918949+00:00 | application: Invalid application metadata: Invalid file |
 | 2025.3 | 253.28294.432 | release | `macM1` | `dc79c41ce851448f4862306173914eee1e63e230410ed65356498efd2d5f0444` | Retrying | 1/5 | 2026-11-13T14:51:17.717437+00:00 | application: Invalid application metadata: Invalid file |
 | 2025.3 | 253.28294.432 | release | `mac` | `c216008ca905efd9ab9271df9599ef38ecb66cba2c61482e7a56434ae3eddee6` | Retrying | 1/5 | 2026-11-13T14:51:46.208553+00:00 | application: Invalid application metadata: Invalid file |
+| 2025.2.6 | 252.28539.687 | release | `macM1` | `0a3bd5cbd3e477fc34504be1ba51b479969d15a10916da9d8c9482e876e2a567` | Retrying | 1/5 | 2026-12-03T07:51:22.199237+00:00 | application: Invalid application metadata: Invalid file |
+| 2025.2.6 | 252.28539.687 | release | `mac` | `b15ad445a7fb8ea756cd08e7be4727cea7a5d1544231d8f46e76dd84877e61e5` | Retrying | 1/5 | 2026-12-03T07:51:46.255148+00:00 | application: Invalid application metadata: Invalid file |
 | 2025.2.5 | 252.28539.674 | release | `macM1` | `9f9dd0592c306649388c53664e2443c86b215633842b56cb006412f1be68d95c` | Retrying | 1/5 | 2026-11-11T04:17:29.325921+00:00 | application: Invalid application metadata: Invalid file |
 | 2025.2.5 | 252.28539.674 | release | `mac` | `9a041da0dd474dd2c7ad5c0bede31efb357b84e541919c0c290b31607450b92b` | Retrying | 1/5 | 2026-11-11T04:18:07.383752+00:00 | application: Invalid application metadata: Invalid file |
 | 2025.2.4 | 252.28539.667 | release | `macM1` | `c54bad3d94d0646451779c9dafd417f49f23cc07d911136e3cbdd18697f3bb39` | Retrying | 1/5 | 2026-11-11T14:36:21.347996+00:00 | application: Invalid application metadata: Invalid file |
@@ -87,6 +94,8 @@ To explicitly retry one product, run `python -m jetbrains_hashes sync --product 
 | 2025.2-EAP1 | 252.18003.138 | eap | `mac` | `ce745a58d566910f802759601435bb387d4ed1fbd91569d0e26f603c97127a41` | Retrying | 1/5 | 2026-11-16T16:16:29.702243+00:00 | application: Invalid application metadata: Invalid file |
 | 2025.2 | 252.23892.529 | release | `macM1` | `5f1822a639b199ec3c2ca7f2352277bfc1727e4e46976bdab71fabf7fe62a280` | Retrying | 1/5 | 2026-11-16T16:11:58.576841+00:00 | application: Invalid application metadata: Invalid file |
 | 2025.2 | 252.23892.529 | release | `mac` | `7fd49bfac7e9150e2827d7c6b9f1ad24405963b50efa948492e3ec3202b0ac84` | Retrying | 1/5 | 2026-11-16T16:12:37.388410+00:00 | application: Invalid application metadata: Invalid file |
+| 2025.1.6 | 251.29188.823 | release | `macM1` | `202b97b9673d9ce3b69e62cf084663f73df844b6eeb4b330e8c711b7568896f5` | Retrying | 1/5 | 2026-12-03T07:52:15.250073+00:00 | application: Invalid application metadata: Invalid file |
+| 2025.1.6 | 251.29188.823 | release | `mac` | `df11d16ed1efdb17a731f046373041ef09233ea332838c04ac584160ae93bd1a` | Retrying | 1/5 | 2026-12-03T07:52:38.339571+00:00 | application: Invalid application metadata: Invalid file |
 | 2025.1.5 | 251.29188.797 | release | `macM1` | `32b85f6503c3bfb4b88a06f447ee9012b8cbea744f0252e77d08ff5bd75053a2` | Retrying | 1/5 | 2026-11-11T04:18:43.494776+00:00 | application: Invalid application metadata: Invalid file |
 | 2025.1.5 | 251.29188.797 | release | `mac` | `18194dc7fbd405fe5557e7157094f2beef897fe8c447b9b9caeef2b8939a3b83` | Retrying | 1/5 | 2026-11-11T04:19:22.272698+00:00 | application: Invalid application metadata: Invalid file |
 | 2025.1.4 | 251.28774.766 | release | `macM1` | `47afa7b7fc6c7a82b5e64f2d1725de29a965aca340d9a149cd1248c7b4b99298` | Retrying | 1/5 | 2026-11-11T14:37:35.453318+00:00 | application: Invalid application metadata: Invalid file |
@@ -249,7 +258,7 @@ To explicitly retry one product, run `python -m jetbrains_hashes sync --product 
 | 2021.1 | 211.7142.1222 | release | `mac` | `3bf2b747cbaea592a9fee7b099df4243016071bc1af911b8e62e991d9e5bd129` | Retrying | 0/5 | 2026-11-09T08:36:42.400520+00:00 | application: Invalid application metadata: Invalid file |
 | 2020.3.6 | 203.8084.3437 | release | `macM1` | `aa17253f9b29c845f0aad6847294d4832cd73df8474321592fc1854db4763ebf` | Retrying | 1/5 | 2026-11-29T15:45:23.621858+00:00 | application: Invalid application metadata: Invalid file |
 | 2020.3.6 | 203.8084.3437 | release | `mac` | `bc2bb0c24bfe799e1fad564b8f82519b3504f4875af76eff10d1a39318b2b0af` | Retrying | 1/5 | 2026-11-29T15:45:47.449715+00:00 | application: Invalid application metadata: Invalid file |
-| 2020.3.5 | 203.8084.3348 | release | `macM1` | `f5a826ab392178ca59808acd7c8a3579debacc63688d908a5dc93626d5c71ae9` | Retrying | 0/5 | 2026-11-09T08:34:43.578708+00:00 | application: Invalid application metadata: Invalid file |
+| 2020.3.5 | 203.8084.3348 | release | `macM1` | `f5a826ab392178ca59808acd7c8a3579debacc63688d908a5dc93626d5c71ae9` | Retrying | 1/5 | 2026-12-03T07:52:54.204617+00:00 | application: Invalid application metadata: Invalid file |
 | 2020.3.5 | 203.8084.3348 | release | `mac` | `9c1b6ebaffbfe6aecbdd5371af88a8a3220ff92ff7cf15414a03e065914a4f3a` | Retrying | 0/5 | 2026-11-09T08:34:59.093590+00:00 | application: Invalid application metadata: Invalid file |
 | 2020.3.4 | 203.8084.1447 | release | `macM1` | `afd0fa8f9fc0fb51f2c64a4c18344734596c15648e373049f6898994bdfc18fe` | Retrying | 0/5 | 2026-11-09T08:35:50.508332+00:00 | application: Invalid application metadata: Invalid file |
 | 2020.3.4 | 203.8084.1447 | release | `mac` | `1e057489d67834ea553124d26eca48bf9c0b8c2c548feb3d0d14464f7dfc27b1` | Retrying | 0/5 | 2026-11-09T08:36:08.518799+00:00 | application: Invalid application metadata: Invalid file |
