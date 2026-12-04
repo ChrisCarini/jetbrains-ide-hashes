@@ -1,9 +1,13 @@
 | Version | Build version | Installer type | Installer SHA256 | Application SHA256 | Release date |
 | --- | --- | --- | --- | --- | --- |
+| 2026.3.1 | 263.8311.151 | `macM1` | `4e303d98accf374ade6a29dd86bde1bd0773882ecc097a0ca6c1a3c8a115d762` | `ff8194c2eb119325c9ffb966ede81d9263e682be3fff84a3108e70f14325ca14` | 2026-12-04 |
+| 2026.3.1 | 263.8311.151 | `mac` | `d0f99d83177a9ec36e792894dbab892a7b5155bc04df04da98da9dae164cb9d3` | `bb91c44edb84e43d0124a0fca727b2c6dd0f82bab758723bb39184d300f70875` | 2026-12-04 |
 | 2026.3.0.1 | 263.7307.337 | `macM1` | `32cdd30d130e323977dda1fcc6f36a0797146466a4e40eb75737239ae9d537a3` | `451b13e7e4241470ec68450eabeef8e015bec777f01f3c0db04c6e20af0d6811` | 2026-11-24 |
 | 2026.3.0.1 | 263.7307.337 | `mac` | `a2e9dd29fde039341a394dbfb392af255b414a1996b6ea552c1cad78f32ef8b9` | `ac56ae60cce97fa0c4bbca77b09d1a72605f3bc6a0e96596e744e930eefa439e` | 2026-11-24 |
 | 2026.3 | 263.7307.184 | `macM1` | `8613d36a4984eff32d2afb56b78e622fa7d6dcb8ed133324e3b0fe788cec416b` | `fc4acd3c453e975bce847f2ee202d49f9bcb0c94fae78fff4759a3519ae457d1` | 2026-11-05 |
 | 2026.3 | 263.7307.184 | `mac` | `831de5a1caf4bd5f797c863ac8ae996d9dc15013e1a381cb9b2fc40d1cda7f70` | `db236785c70733c11b18e5f3e5911227812cca097098d7d89cfec022115ca611` | 2026-11-05 |
+| 2026.2.6 | 262.13037.5 | `macM1` | `fc53365badf4e9135d4fef3817080aa082e31c04995d3795c8812e83edd676e0` | `9e66e4e7e793f0992d207f3a8805b6159e4ebd7dbe73ff9a48ce970cae0d7b4f` | 2026-12-03 |
+| 2026.2.6 | 262.13037.5 | `mac` | `13b09b58cde9725ec98f69f1135bc7e2ebd9ae49572d8139f8cd8bfec7c6230a` | `077d87813cc64d1c9cc40432e5f6aecf668c2adbbcddef5c84a9744fb3c06fd6` | 2026-12-03 |
 | 2026.2.5.1 | 262.12573.56 | `macM1` | `63f144ab193c9acbda28fb9d5fe5c6f7fd1df25dec5b8aa43687f2ea8007b682` | `148cb0cd2fae02c32a3bcd4a5a1a1d04c0f8b7da7a684179edd5d12afb269c52` | 2026-11-24 |
 | 2026.2.5.1 | 262.12573.56 | `mac` | `c5fb285b0cb03cca6dbca370866fd7c592e8d5da2a0e9b3eb58b406817fa4e82` | `3fb9d8110b0da6e3c72ad4548ec395d12a5863fb9384cca7c4f8279747798e11` | 2026-11-24 |
 | 2026.2.5 | 262.12573.34 | `macM1` | `b8b3c5b2f725523889bf884d74bf4139f61bfc58ec01d73ef3d3aba5567c8d97` | `40e6318a49e5f69bf0788e51d4697a13c9d4b89f1d80236007b12c15923bcf2d` | 2026-11-13 |
@@ -324,7 +328,7 @@
 
 Product: **Gateway** (`GW`). [Machine-readable history](../data/GW.json).
 
-Installer hashes: **314/314**; application hashes: **314/314**; not advertised: **0**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **318/318**; application hashes: **318/318**; not advertised: **0**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 

@@ -4,6 +4,8 @@
 | 2026.3.0.1 | 263.7307.348 | `mac` | `f1e9383d79d66dddd5e64e154c85b9fed87ad3b370b18aafd90be2e6a53a34f4` | `e5aa67d6975fad62971005b5dc926441d87fe7b48a9d63a34eed8fc2d43f85d3` | 2026-11-24 |
 | 2026.3 | 263.7307.202 | `macM1` | `d333faf67126b1c178e58f1b428931d4b400bff6fd6f254251f00e5442a09477` | `19508d17188911001aa50232881fda31560121c3a5e5430d74119ea09e9c166d` | 2026-11-05 |
 | 2026.3 | 263.7307.202 | `mac` | `9c9034708549712f91e20780ee6e7bf5ebb56c28143220950e6eed225f1f9daf` | `b96fb57384b325e942d2506a1f772f2bd84ec7d9816c1b2b0d153e67b0dfaab9` | 2026-11-05 |
+| 2026.2.6 | 262.13037.23 | `macM1` | `8168c85223d8ef820818ac763a380a6ed60d841464322e7debf01da7b113d730` | `c2a3ca47351046fea5b78cd8850e2ea476dddb0fe42d8cd4fb0603b70dcef53a` | 2026-12-04 |
+| 2026.2.6 | 262.13037.23 | `mac` | `3e1d505ab5b44d493ec62b4db70f8aa244d90fc111723e3539d67f1ed4bd3393` | `46c26739a5b049133502dbd055b0673e55cba260f0bf6c32230f45c34bed1ee0` | 2026-12-04 |
 | 2026.2.5.1 | 262.12573.63 | `macM1` | `cc106715fc8539b8d53f75bf864960d6517ccbef854130aed3f808c131205efe` | `2756a497213356774fa297ee5e2b03672c886a0624da7e5658d032fb4f1164fc` | 2026-11-24 |
 | 2026.2.5.1 | 262.12573.63 | `mac` | `4484366cbc7a89f6f8ec97e15d7df34f3c3175feb922640c07a608bb0ea5f621` | `ab240fa5e2e4548daf47f73eaa51e321704de76bfe2909f4d76e2a76155f9b96` | 2026-11-24 |
 | 2026.2.5 | 262.12573.27 | `macM1` | `e5d5a923b71c523aae9c7275ded2dfa55deefa332be0fa6970523c4eb6f1a8fc` | `898e53e166456177f9f31da5921afc4e10fc390cc7e1f4b6d2051013b3ce27d0` | 2026-11-13 |
@@ -690,7 +692,7 @@
 
 Product: **WebStorm** (`WS`). [Machine-readable history](../data/WS.json).
 
-Installer hashes: **680/680**; application hashes: **680/680**; not advertised: **196**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **682/682**; application hashes: **682/682**; not advertised: **196**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 

@@ -6,6 +6,8 @@
 | 2026.3.1 | 263.7307.313 | `mac` | `78b8cecbdb56ac6d4ace3cda661fad44e7b6bad455bd8f022c1bdb67cfb52bf5` | `7065c28130bcfaf2ea2ac97bdc69f64c3742ab5d87cf73fb366f2ff3afc96770` | 2026-11-16 |
 | 2026.3 | 263.7307.214 | `macM1` | `d799d59e027a3a602120c0955e27389167cd4d68ad2ef17c8f31aee2712525ce` | `fb82779a4022fa8946489214bf672319d40d118f8365e04a9b8cd707af9aa251` | 2026-11-05 |
 | 2026.3 | 263.7307.214 | `mac` | `505688885922900b2992270dda2359006f3ea7daa8d6a03ba79a2785a10361f3` | `758a00a0012a1570a43f7c8420985c01d7c666c448294975e81fca1faa709805` | 2026-11-05 |
+| 2026.2.7 | 262.13037.26 | `macM1` | `250870cce21ef049cb8065f85ba946d0d1f89ba7b7e9751232fc56d912597fa2` | `c44d73b9c00d7e6458492d464f7f25d35124b04db17ceba1eb22b397ac0be863` | 2026-12-03 |
+| 2026.2.7 | 262.13037.26 | `mac` | `707cb7a80970ce2aba377ffb10bebcd7e8e2b3f91c34359dcf89dd4a3b701d9d` | `9631d9b153fc510d448314b4632c6cb52cae4cb57a0b4ec28732ca4a45139da7` | 2026-12-03 |
 | 2026.2.6.1 | 262.12573.62 | `macM1` | `3264776898e53b4f33e9ff1558768299edb6dd4f246126d7e64ebbe83c0fd155` | `38c0b46b625caa482c647aad979c0fff4880c73f1275e5c3472f479bb5b7dd72` | 2026-11-24 |
 | 2026.2.6.1 | 262.12573.62 | `mac` | `8a1145b5eddc5710937e3ec810dc6810a3e9ed595fa6d9a8a1697504b36d142a` | `0c89c44f09aefd7009a967e9fd2217f2b49b7398717f3a70668c3bd05372b99e` | 2026-11-24 |
 | 2026.2.6 | 262.12573.30 | `macM1` | `ddb611187ca3fa7a9c92d42c36dc10612fb26a77e537fab156e58d0bf034f03a` | `baddf391b54f15be4227d1239935c60b67486f6ed3b1f445a4ee543957155ab3` | 2026-11-13 |
@@ -324,7 +326,7 @@
 
 Product: **RustRover** (`RR`). [Machine-readable history](../data/RR.json).
 
-Installer hashes: **314/314**; application hashes: **314/314**; not advertised: **0**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **316/316**; application hashes: **316/316**; not advertised: **0**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 

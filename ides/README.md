@@ -10,24 +10,24 @@ Each product page starts with released versions, followed by every other API cha
 | [AppCode](AC.md) | `AC` | 185/185 | 185/185 | 207 | 0 |
 | [CLion](CL.md) | `CL` | 386/386 | 386/386 | 116 | 0 |
 | [CLion Nova](CLN.md) | `CLN` | 14/14 | 14/14 | 0 | 0 |
-| [DataGrip](DG.md) | `DG` | 402/402 | 399/402 | 86 | 3 |
+| [DataGrip](DG.md) | `DG` | 404/404 | 401/404 | 86 | 3 |
 | [Datalore](DL.md) | `DL` | 0/0 | 0/0 | 2 | 0 |
 | [Datalore Enterprise](DLE.md) | `DLE` | 0/0 | 0/0 | 92 | 0 |
 | [DataSpell](DS.md) | `DS` | 248/248 | 246/248 | 0 | 2 |
-| [Gateway](GW.md) | `GW` | 314/314 | 314/314 | 0 | 0 |
-| [GoLand](GO.md) | `GO` | 548/548 | 548/548 | 72 | 0 |
-| [IntelliJ IDEA](IIU.md) | `IIU` | 675/675 | 675/675 | 267 | 0 |
+| [Gateway](GW.md) | `GW` | 318/318 | 318/318 | 0 | 0 |
+| [GoLand](GO.md) | `GO` | 550/550 | 548/550 | 72 | 0 |
+| [IntelliJ IDEA](IIU.md) | `IIU` | 679/679 | 679/679 | 267 | 0 |
 | [IntelliJ IDEA Community Edition](IIC.md) | `IIC` | 523/523 | 522/523 | 267 | 1 |
 | [JetBrains AI Assistant for Visual Studio Code](VSCAI.md) | `VSCAI` | 0/0 | 0/0 | 38 | 0 |
 | [MPS](MPS.md) | `MPS` | 284/284 | 0/284 | 234 | 0 |
 | [MPS IntelliJ IDEA plugin](MPSIIP.md) | `MPSIIP` | 0/0 | 0/0 | 198 | 0 |
-| [PhpStorm](PS.md) | `PS` | 691/691 | 689/691 | 165 | 2 |
+| [PhpStorm](PS.md) | `PS` | 695/695 | 689/695 | 165 | 2 |
 | [PhpStorm Light](PSL.md) | `PSL` | 12/12 | 12/12 | 0 | 0 |
-| [PyCharm](PCP.md) | `PCP` | 623/623 | 622/623 | 239 | 1 |
+| [PyCharm](PCP.md) | `PCP` | 625/625 | 622/625 | 239 | 1 |
 | [PyCharm Community Edition](PCC.md) | `PCC` | 464/464 | 464/464 | 232 | 0 |
-| [ReSharper for Visual Studio Code](VSCRS.md) | `VSCRS` | 0/0 | 0/0 | 60 | 0 |
+| [ReSharper for Visual Studio Code](VSCRS.md) | `VSCRS` | 0/0 | 0/0 | 62 | 0 |
 | [Rider](RD.md) | `RD` | 469/469 | 469/469 | 71 | 0 |
-| [RubyMine](RM.md) | `RM` | 694/694 | 694/694 | 176 | 0 |
-| [RustRover](RR.md) | `RR` | 314/314 | 314/314 | 0 | 0 |
-| [WebStorm](WS.md) | `WS` | 680/680 | 680/680 | 196 | 0 |
+| [RubyMine](RM.md) | `RM` | 698/698 | 698/698 | 176 | 0 |
+| [RustRover](RR.md) | `RR` | 316/316 | 316/316 | 0 | 0 |
+| [WebStorm](WS.md) | `WS` | 682/682 | 682/682 | 196 | 0 |
 | [Youtrack Workflow Editor](YTWE.md) | `YTWE` | 1/1 | 0/1 | 1 | 1 |

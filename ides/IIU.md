@@ -1,9 +1,13 @@
 | Version | Build version | Installer type | Installer SHA256 | Application SHA256 | Release date |
 | --- | --- | --- | --- | --- | --- |
+| 2026.3.1 | 263.8311.190 | `macM1` | `89d8c21ea4022bb97f491cb8bec23e4df2290bd9cebb41591b2ca6e946f26d30` | `6d740a7987786f2ec91c7565497fbee615a0e29a386e7501415c4771b1f201b9` | 2026-12-03 |
+| 2026.3.1 | 263.8311.190 | `mac` | `652f448ad40200a44246ddb79f37a659858bb0d5334f161970633e0384748947` | `a034f1d004bbcba9e6186742f75e8e2658f849e0ba4b1907b25e96e96c76f6a7` | 2026-12-03 |
 | 2026.3.0.1 | 263.7307.353 | `macM1` | `b855345099ee8402e2e6c529d69467d1581dd90a65477e7a76b0b119f21fda4e` | `1741b7aafeb16ed2b456abad86ce4c33868a1119eabcdb7d4a2fd150c6433a67` | 2026-11-24 |
 | 2026.3.0.1 | 263.7307.353 | `mac` | `d334d0d4dd394db59c4c08db452ce601ce655df3d842e1845263d7fbdf80d3c0` | `95a17e780575e762ecec80d7c6e55310e412a71c7f963f645685f042a9ec59e2` | 2026-11-24 |
 | 2026.3 | 263.7307.200 | `macM1` | `6de6512375736915faec6166026a7572dd03a03fa7e8c87bb51f8fef3d5cc5aa` | `2f9ff57814cc03916bcecca2b05122534793214d4243f7e565e4735c8e1b0785` | 2026-11-05 |
 | 2026.3 | 263.7307.200 | `mac` | `41ae3398b87a09c3d2886fd0cd41ead4f0c05e868b99893218d8c4aacc408400` | `a8a9afb55bd72a148f245e9fc2604993743f0b509f61fbc462a3d59594c731dc` | 2026-11-05 |
+| 2026.2.6 | 262.13037.15 | `macM1` | `92890df2984babd383751a4c67aa336083c07284e98b7b17dbf1403c56f8be54` | `a9ddd77be5c403e706910279f2e6ceaaf78b91dc8272be5d5f9bed54994f76c8` | 2026-12-03 |
+| 2026.2.6 | 262.13037.15 | `mac` | `ec7a880644f817e8b04d91454a92603579417bd5e2986bd830e8ec36b3cb012f` | `49128b8bcec76ada6d5e5374717391cc50f0ea4d6c61597117ae214048133519` | 2026-12-03 |
 | 2026.2.5.1 | 262.12573.58 | `macM1` | `e4f29ca566b5039ad434688ac6d0b08010e521a07d7a2476f9a16641cd6641cd` | `5236ee6c47a94e40f6acc5d6ec9419e6d89ad5ed0d6ca5de1aaacc85681466f3` | 2026-11-24 |
 | 2026.2.5.1 | 262.12573.58 | `mac` | `2091457835f04df6211a4aa0f89afe0f58f70350ca27e45fab2b312ccb69e8ef` | `20be06d74413d8554d8d320d456185aece4f009a46dbf24deac4d2ddf0f8f0f4` | 2026-11-24 |
 | 2026.2.5 | 262.12573.28 | `macM1` | `db52c74ed2a997f7790431ce9fc968581208c90ccc42ed834024f6173154c441` | `895ec01f5f8db7a897e3a3e8ffc9d0a75f74e43e3a0a856ee7a7379cf4796a3e` | 2026-11-13 |
@@ -685,7 +689,7 @@
 
 Product: **IntelliJ IDEA** (`IIU`). [Machine-readable history](../data/IIU.json).
 
-Installer hashes: **675/675**; application hashes: **675/675**; not advertised: **267**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **679/679**; application hashes: **679/679**; not advertised: **267**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 

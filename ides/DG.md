@@ -4,6 +4,8 @@
 | 2026.3.0.1 | 263.7307.336 | `mac` | `5a0dad8c158013c070abf1ee668689ff5d29e0d5d4fdb03206ecb2d2d808495c` | `fec134b547aaf00dc622cda83181ea927b0bb4e83b93c0dae95676325acb2281` | 2026-11-24 |
 | 2026.3 | 263.7307.216 | `macM1` | `17201e7bf85313612ba5e7644f8b2293c0fc95137e2e442879f94899df8ec735` | `7fecab6502eadc5278943864b8f66b6c6aca36d11836a92d194229a7a0896d85` | 2026-11-05 |
 | 2026.3 | 263.7307.216 | `mac` | `24df7d8f6b35406dd2576c2e5874bf4e125da9787e2e33d2acae488eb31f2f54` | `bdfc9286aef8c8c68cd91a98728216574960f6eb7ce92d8e17bd9ae2d9b63247` | 2026-11-05 |
+| 2026.2.8 | 262.13037.17 | `macM1` | `d0f5483ab8d7bfeea0cb75ad072bb4828e6b0e56ea47306ad843cda10375a129` | `d5f03674c78bcc065fe82f154f1dc73867be39f9cfc6eae5f745cac3de490eba` | 2026-12-03 |
+| 2026.2.8 | 262.13037.17 | `mac` | `f7bf1f2c0a37698aaa38712876359c8c1ad15fa79912eeb8ce539ac3e04c96aa` | `4632fab98fef1d4a9ed85b2ef575288b45203b0808a765d94b37f16cacb5e984` | 2026-12-03 |
 | 2026.2.7.1 | 262.12573.55 | `macM1` | `3b83b80befdbbca9d9d1f5b732b84fbeb055dce0201500e6473c2eb15652408c` | `73f9d484cff2dc4c2b1accaa75b9fa263fdf3329f838c7ae5cbfb759bd32c242` | 2026-11-24 |
 | 2026.2.7.1 | 262.12573.55 | `mac` | `0a55374decc847977a4a43dc902437866d7d75e458ee42fc07a48626a7a44d0d` | `28f5f3919a2fda2ff41dac5c00dd278d6a0373dd9ccd995b2ceee02c8742fd59` | 2026-11-24 |
 | 2026.2.7 | 262.12573.38 | `macM1` | `9cca4a0caab6291f8fc482408cb3ffbbca62718c4a78f3579bf68e7585f9aa02` | `209ef38360f92e51b0f97845b3ab2a44b3d9dfcefc4c0c623fba22cd685d4dfb` | 2026-11-16 |
@@ -412,7 +414,7 @@
 
 Product: **DataGrip** (`DG`). [Machine-readable history](../data/DG.json).
 
-Installer hashes: **402/402**; application hashes: **399/402**; not advertised: **86**; quarantined: **3**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **404/404**; application hashes: **401/404**; not advertised: **86**; quarantined: **3**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 
