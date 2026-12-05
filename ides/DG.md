@@ -1,5 +1,7 @@
 | Version | Build version | Installer type | Installer SHA256 | Application SHA256 | Release date |
 | --- | --- | --- | --- | --- | --- |
+| 2026.3.1 | 263.8311.197 | `macM1` | `7daf495068c745d423df5f55da69ed8b19734d7ea9b6b32e4b4b51b8e785fc53` | `7f247161a489ae827e398e53346bd12df6274938dc98a307cc7acb758ae7cb58` | 2026-12-04 |
+| 2026.3.1 | 263.8311.197 | `mac` | `082f2558f831ec18af5f9eb7d9c0eb9aca04312402df5dc84fe14207e423e95d` | `30f32bce7c0d40652dc16309d1721312854b8e8cb463702c3566ec1cc93ff428` | 2026-12-04 |
 | 2026.3.0.1 | 263.7307.336 | `macM1` | `a607bf625b54ba6846abdc3b5021a738310707bb1aca4d95e6af1857ef0d02f8` | `b3a60c9f0c13b4e02dfcb7a05ecb4e657b50b094c405a34be004fdb14b376ef0` | 2026-11-24 |
 | 2026.3.0.1 | 263.7307.336 | `mac` | `5a0dad8c158013c070abf1ee668689ff5d29e0d5d4fdb03206ecb2d2d808495c` | `fec134b547aaf00dc622cda83181ea927b0bb4e83b93c0dae95676325acb2281` | 2026-11-24 |
 | 2026.3 | 263.7307.216 | `macM1` | `17201e7bf85313612ba5e7644f8b2293c0fc95137e2e442879f94899df8ec735` | `7fecab6502eadc5278943864b8f66b6c6aca36d11836a92d194229a7a0896d85` | 2026-11-05 |
@@ -414,7 +416,7 @@
 
 Product: **DataGrip** (`DG`). [Machine-readable history](../data/DG.json).
 
-Installer hashes: **404/404**; application hashes: **401/404**; not advertised: **86**; quarantined: **3**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **406/406**; application hashes: **403/406**; not advertised: **86**; quarantined: **3**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 

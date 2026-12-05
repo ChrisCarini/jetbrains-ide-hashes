@@ -6,8 +6,8 @@
 | 2026.3.0.1 | 263.7307.329 | `mac` | `b2512091fc9af33d7f73e7c2159bc3eb5a2bb789b6f865ee275fb039a4067de5` | `844145fb820827ea58d9cd8a59db587e73a440ee04ba6943116246ce874563c5` | 2026-11-19 |
 | 2026.3 | 263.7307.206 | `macM1` | `6a4ba27899d8ff6462bec0e84aa8251810d151215643ef36806cd47f9c89df32` | `b61e8b630690c49ae3bd6de43967620c05a517d6ce2543f521a03b57b157c576` | 2026-11-05 |
 | 2026.3 | 263.7307.206 | `mac` | `2b30e1cadc391c4e79620ec7d2d488ed0bd79d0045a246a9a25635a4bf4630b5` | `12f02a0af066807d993bf0212e43ab5f33c91995935a66f8c2af9820db2a9529` | 2026-11-05 |
-| 2026.2.6 | 262.13037.18 | `macM1` | `4546daa98b7529533eeb02d17947eccdd367415d8f9c585a3e6f75d6d4bb21fa` | Pending | 2026-12-03 |
-| 2026.2.6 | 262.13037.18 | `mac` | `86df443558b5a0400493bed74843b97e7d41f64f098a7b959ce721e627a4bd5b` | Pending | 2026-12-03 |
+| 2026.2.6 | 262.13037.18 | `macM1` | `4546daa98b7529533eeb02d17947eccdd367415d8f9c585a3e6f75d6d4bb21fa` | `347937d6c376312a93cf948a551d17d34953e1bc9fafb79eb639a20bf70f8441` | 2026-12-03 |
+| 2026.2.6 | 262.13037.18 | `mac` | `86df443558b5a0400493bed74843b97e7d41f64f098a7b959ce721e627a4bd5b` | `1f8f3470646380b924c912de55969a32972fb163d395e4410aeb28bde99eb361` | 2026-12-03 |
 | 2026.2.5.1 | 262.12573.60 | `macM1` | `b17b2227edc625b9e3e91eab72aaf1ee4dbf212af88f81c779d671d11b798117` | `80bb7c44400f11979a06a466642380a0242a9aaed5f9a795c2e14f111d8ee5d1` | 2026-11-24 |
 | 2026.2.5.1 | 262.12573.60 | `mac` | `21f5df407c25c589e109bb85a0ff127bb0b1bb2636ddf30045969fdfedd90e39` | `1c535527a84a2dc965cfbb7ddee0d9f73710baf30074e3c3855f40d8a31caf5f` | 2026-11-24 |
 | 2026.2.5 | 262.12573.39 | `macM1` | `3a4b6b368ef2d84218a0ec11e5c5a979274d82cb63e047ad5a742af4266a85f4` | `e7ebacf38c5862b7f22934d8ccb7d803ddb02360280bfad6237539e36b5c2a33` | 2026-11-13 |
@@ -635,7 +635,7 @@
 
 Product: **PyCharm** (`PCP`). [Machine-readable history](../data/PCP.json).
 
-Installer hashes: **625/625**; application hashes: **622/625**; not advertised: **239**; quarantined: **1**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **625/625**; application hashes: **624/625**; not advertised: **239**; quarantined: **1**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 

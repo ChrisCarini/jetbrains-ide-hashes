@@ -1,13 +1,13 @@
 | Version | Build version | Installer type | Installer SHA256 | Application SHA256 | Release date |
 | --- | --- | --- | --- | --- | --- |
-| 2026.3.1 | 263.8311.189 | `macM1` | `f3a57b6fc83ee85a5c8a4b81282f0b7ff530fd9b7275ecd7a583b5060e37cc4f` | Pending | 2026-12-04 |
-| 2026.3.1 | 263.8311.189 | `mac` | `e038f9fd4c9943d746d9e5d4c11be6ceef6c0b724c91ecf91ae54eabd9aeb92c` | Pending | 2026-12-04 |
+| 2026.3.1 | 263.8311.189 | `macM1` | `f3a57b6fc83ee85a5c8a4b81282f0b7ff530fd9b7275ecd7a583b5060e37cc4f` | `c0e62435d0f03e308f6cbee08e6f6370e4fb7a9a7c53b6dc1511acb90fa8c305` | 2026-12-04 |
+| 2026.3.1 | 263.8311.189 | `mac` | `e038f9fd4c9943d746d9e5d4c11be6ceef6c0b724c91ecf91ae54eabd9aeb92c` | `1fd2440ecf2c8d350854e4c9432d42f7c019fde6596a3c0051a8756a82ab4092` | 2026-12-04 |
 | 2026.3.0.1 | 263.7307.352 | `macM1` | `abc8e790281748c08e5fd8919bdcedd0cc27771d862747051b81bc0a1e6db279` | `ced18c387dd3ee3bc9721e946867b29d3b993090c93ef32507fd9d8ad1749879` | 2026-11-24 |
 | 2026.3.0.1 | 263.7307.352 | `mac` | `8dcb6f6a78cf0da0180f78280dc7dc6150d13d601d04b4721437438a1a9e9aa8` | `c5d53906c12d69a9cfb14856ec1d7940a9430a481c51b12edb027e9281a86fb3` | 2026-11-24 |
 | 2026.3 | 263.7307.215 | `macM1` | `596814016d9f79a5fec096dcd863d699f134adba165340040505c835f8c7fed2` | `e6d5faf6f42480ac0ec24056881b447436f96c92d2cab6a44eafa5141a9e2e36` | 2026-11-05 |
 | 2026.3 | 263.7307.215 | `mac` | `4a716c086281572be52d546501cdab7c2bab6102cda30f6568d5b9c57522614e` | `7f503a7da10db04f4c5bbf9ae0e73980880dd1c8501c1c275a2a3ebcf35c0148` | 2026-11-05 |
-| 2026.2.6 | 262.13037.25 | `macM1` | `f853a50d4a740cdea2cef5c23ec2c88940b5ea1acd0260514cca90ebf97f192a` | Pending | 2026-12-03 |
-| 2026.2.6 | 262.13037.25 | `mac` | `a2a5c9133be0bc2a0a4ae54519db19d4b3c1958c2214f1a383a67ef0fa9dae04` | Pending | 2026-12-03 |
+| 2026.2.6 | 262.13037.25 | `macM1` | `f853a50d4a740cdea2cef5c23ec2c88940b5ea1acd0260514cca90ebf97f192a` | `c994b03a587ac7995648a6ac2ba7c1de508d948da4683936934ab177b0cc5006` | 2026-12-03 |
+| 2026.2.6 | 262.13037.25 | `mac` | `a2a5c9133be0bc2a0a4ae54519db19d4b3c1958c2214f1a383a67ef0fa9dae04` | `6f175116dd37d4ff27aa2d5f0d347857f54b9b9f7546ca03022ef9636f807232` | 2026-12-03 |
 | 2026.2.5.1 | 262.12573.59 | `macM1` | `6e0b5d0b0f77048336f3333c4390d763df1cd0565798711fba4c4b0b51d68b2c` | `079fe70d21a10600e5a5c16e6712f7e6488f9d003f273c0e9f4736c3b059ec13` | 2026-11-24 |
 | 2026.2.5.1 | 262.12573.59 | `mac` | `4ea1cb9ef75e3782a016e70951ba0f9617e8ef8099c114d440fc6a6e4c35d853` | `17669c933659f716e9419b9760b75314192d2e875437ee247cc9f6822227f83a` | 2026-11-24 |
 | 2026.2.5 | 262.12573.41 | `macM1` | `1a9027a32dfb59cef44cf5c7e95d818a9666c682d286c61b1f35f2c236261392` | `ee4eabf8355d3ede901564a9ae3b17ee3c33a2e3a2c693c2590cad5ddd0829fe` | 2026-11-13 |
@@ -705,7 +705,7 @@
 
 Product: **PhpStorm** (`PS`). [Machine-readable history](../data/PS.json).
 
-Installer hashes: **695/695**; application hashes: **689/695**; not advertised: **165**; quarantined: **2**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **695/695**; application hashes: **693/695**; not advertised: **165**; quarantined: **2**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 
