@@ -1,5 +1,7 @@
 | Version | Build version | Installer type | Installer SHA256 | Application SHA256 | Release date |
 | --- | --- | --- | --- | --- | --- |
+| 2026.3.1 | 263.8311.200 | `macM1` | `a693fb353911c37600dc3ade09982647b9092214c0be34540fd9cf357f1249a8` | `415a89a97219a1d3645e6d24d89af0328345b2c62350d77e611cea97cd403b97` | 2026-12-07 |
+| 2026.3.1 | 263.8311.200 | `mac` | `63e6c7f9e4454691d601771cdd4be17ffe780e74e06ee7c24b0f3940a1da72ca` | `4774b8704b43eabdd5cffeeba866fbc4eb5e35a9baf3c84dd5f5085294d1cead` | 2026-12-07 |
 | 2026.3.0.3 | 263.7307.368 | `macM1` | `676c5cd7c9a8adf51023926ed5185f87fd96fa1bb4e21c2fca83df41b971a3d5` | `1d71cfa7c86518b4d0db67af0782b4de39ca3a32b6d5009f8bed6609181239e2` | 2026-11-30 |
 | 2026.3.0.3 | 263.7307.368 | `mac` | `36386bb335f71c85ff7cd264bd587cf5bf136e82852657948645d0d0f0bdb737` | `09204560526cf39a293417032e36d41a51e57ec80ca8d78644b67c2def62ac46` | 2026-11-30 |
 | 2026.3.0.2 | 263.7307.347 | `macM1` | `5affedbb379b512312698e42d04a01a2bd68416a319dc7daa482c4fd21614a70` | `28c10ed506196c7c03a681fd88ccb739a55a90f90cb9f31df77300a2446131b6` | 2026-11-24 |
@@ -8,6 +10,8 @@
 | 2026.3.0.1 | 263.7307.257 | `mac` | `dda109eeb07e9ee562719f32c5dc5708491035a49ffac7d8a9d85ef6958bf308` | `ae7a495d5787c996c2cc88d04e7ae20d6cbaf45f08f30a421b2473c119160de6` | 2026-11-10 |
 | 2026.3 | 263.7307.209 | `macM1` | `af62fec6fe5acc793f18680376deaaa2ad6ae70eeb98d349102fddd46b41ee7e` | `0d4ed19b385266074a5b844c76a089ac4a180baa57426fb55034b1af1848a1aa` | 2026-11-05 |
 | 2026.3 | 263.7307.209 | `mac` | `b9252dbe765afb3dc3a4d477517d97ab969b1aca6b019506eb111e5ca9d4e9dc` | `b7ffca748795cec06b7502c6adc978433b1f13f5f95fbc9574646ff7a7a01719` | 2026-11-05 |
+| 2026.2.6 | 262.13037.30 | `macM1` | `67225b5da784c5a4b6acaf2194a05bc53d9996fe4ac776766241daf5062f9d2d` | `3c5131021c5a5ce5145247ba0ca0c366746c2c4803ed3024af241eab2adac529` | 2026-12-07 |
+| 2026.2.6 | 262.13037.30 | `mac` | `e6900963819d4b556fb495d36f6fc43701039b797e185e7ab1e574913f94278c` | `d109694e8304dd01120c14632668c24695709d549876c2215a3b2e65a855226e` | 2026-12-07 |
 | 2026.2.5.1 | 262.12573.54 | `macM1` | `68fd25fa12b65258b718524ec07abadf920d021d9c6feb5a65a2e880107d1575` | `0e75f57daf2d8b461411f848f6dcdb933132be0b968198224735190051d80487` | 2026-11-24 |
 | 2026.2.5.1 | 262.12573.54 | `mac` | `6789afe39e372cce57005c8d00e652dff7618b4d6f2101eb951199c764df9793` | `3bcaefbace02e78151a7b3c3f3391ff1e9c443ea43b32c160509f09920ed1fab` | 2026-11-24 |
 | 2026.2.5 | 262.12573.12 | `macM1` | `1cf1e0277637f86c03aa123060a981e4ff1e7209df95a2d0c208f40487055cc4` | `438d798cc879a54774da083f80a51dc39f1133f0772645ceb917941cc1e8d454` | 2026-11-10 |
@@ -396,7 +400,7 @@
 
 Product: **CLion** (`CL`). [Machine-readable history](../data/CL.json).
 
-Installer hashes: **386/386**; application hashes: **386/386**; not advertised: **116**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **390/390**; application hashes: **390/390**; not advertised: **116**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 

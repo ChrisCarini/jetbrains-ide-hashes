@@ -1,5 +1,7 @@
 | Version | Build version | Installer type | Installer SHA256 | Application SHA256 | Release date |
 | --- | --- | --- | --- | --- | --- |
+| 2026.3.1 | 263.8311.205 | `macM1` | `47a55d620ed21e92b98a9cabec6c1112e5b7d503a053809a58f189dd759283f3` | `a494a9fdd6d3ac5e8199eeeb1ed813e742de27be1f3860758b90a1df6cefd809` | 2026-12-07 |
+| 2026.3.1 | 263.8311.205 | `mac` | `8af81ffdb5ec225f0862ab2e039a208ffa3fcd8fd39e93f4d792da6c72ae9680` | `4bea405ce196cbfa3bbad2306f50e1471fabfefef53fa96d99ae3def98a51967` | 2026-12-07 |
 | 2026.3.0.2 | 263.7307.355 | `macM1` | `09c41ce0f3aa5dc3df7fd14cc002f2a73e0490e5c85f869ad7292de44e093bbc` | `05f9866c430658ff220d57e01ea3e3f9f494f7ce830584964af1191052f6f087` | 2026-11-24 |
 | 2026.3.0.2 | 263.7307.355 | `mac` | `87dd09dcf23e884501b603e251492dd9cbf92073cd7a9921ed4017422238b6d0` | `e966b5dfa55efef1d801d0825626ea404dfe3ff9a56d4845eb82cbdf463fe352` | 2026-11-24 |
 | 2026.3.0.1 | 263.7307.325 | `macM1` | `16ec16fc16a2cbaf32102086adf7f26182574d81ebed6dfc775ac3767ca8e5ab` | `97f1ece9cf614c41eec3d6799e384e0ecaa3512f087820fd557727c916718552` | 2026-11-18 |
@@ -479,7 +481,7 @@
 
 Product: **Rider** (`RD`). [Machine-readable history](../data/RD.json).
 
-Installer hashes: **469/469**; application hashes: **469/469**; not advertised: **71**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **471/471**; application hashes: **471/471**; not advertised: **71**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 
