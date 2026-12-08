@@ -1,5 +1,7 @@
 | Version | Build version | Installer type | Installer SHA256 | Application SHA256 | Release date |
 | --- | --- | --- | --- | --- | --- |
+| 2026.3.1 | 263.8311.214 | `macM1` | `352fcc04f48ff02c555135eaab302c0c933a68a9fb7c8b5c050a29505db50262` | `21652dbe835a6f1c1e6b4fadfc08ed7489925f60d62360b880d4f18fe0196a07` | 2026-12-07 |
+| 2026.3.1 | 263.8311.214 | `mac` | `154c4d186e7b145d10888fa59c7fbe6938877a08f9804efe8e6c617003900ef8` | `beefdac07b6b76f3a3f3e3cb3058ee534c3513f7d658e0ddcaf0deaf92f6103c` | 2026-12-07 |
 | 2026.3.0.1 | 263.7307.354 | `macM1` | `423537fd95b77c3b2443c272edc23ace7ae4a21576a6427a1211dfb9da1cd132` | `e76cfc421cfd0b5e511edf5385e38d45ed3c1c4e3ab679fc2dcc9c19661ec58c` | 2026-11-24 |
 | 2026.3.0.1 | 263.7307.354 | `mac` | `36bfb7313079fa3a7aaefd4a19aff73947d0f813f1ad2fe428794245821d85e1` | `858ee41ecd32ee572e633c351268066af95e270f0ffa569b000b096342fdff6c` | 2026-11-24 |
 | 2026.3 | 263.7307.211 | `macM1` | `8f83727c7dd0cbdd50bfa0e43cc81e44fe0d4de1e76f634b19a365cc7c867827` | `7c967dfeb51f7daa7d52a6a0cb51d2fcbcaefef7ce1f3d984dad6cdd81c1a4f6` | 2026-11-05 |
@@ -560,7 +562,7 @@
 
 Product: **GoLand** (`GO`). [Machine-readable history](../data/GO.json).
 
-Installer hashes: **550/550**; application hashes: **550/550**; not advertised: **72**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **552/552**; application hashes: **552/552**; not advertised: **72**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 

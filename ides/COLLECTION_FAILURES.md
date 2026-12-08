@@ -1,6 +1,6 @@
 # Collection failures
 
-**10 quarantined; 284 retrying.** Generated from the saved JSON histories, not just the latest workflow run.
+**10 quarantined; 285 retrying.** Generated from the saved JSON histories, not just the latest workflow run.
 
 After **5 consecutive identical collection failures**, an unchanged record is quarantined: its missing hashes remain unavailable, but it no longer keeps collection jobs queued. Errors are not evidence of a verified artifact. Changed metadata or a new installer checksum can create fresh work. Quarantined checksum failures can also recover through a successful lightweight checksum probe; failed or budget-limited probes do not requeue quarantined records.
 
@@ -41,11 +41,12 @@ To explicitly retry one product, run `python -m jetbrains_hashes sync --product 
 
 | Version | API build | Channel | Installer type | Installer SHA256 | State | Identical failures | Last result / attempt (UTC) | Stage and reason |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026.3-EAP1 | 263.8311.528 | eap | `macM1` | `83cab022ab9876ad42d02ba828a4cbc5d9f0b74332930838353c12563180d94f` | Retrying | 1/5 | 2026-12-08T18:46:59.044398+00:00 | application: Invalid application metadata: Invalid file |
 | 2026.2.1 | 262.12573.776 | release | `macM1` | `f4252c4d278c9c8e8eea0c0f57fbe42b8d6de559ac2aaa301c0c7d6ad53fa160` | Retrying | 1/5 | 2026-12-03T07:49:22.705291+00:00 | application: Invalid application metadata: Invalid file |
 | 2026.2-RC2 | 262.11879.672 | eap | `macM1` | `d5e23bea45087d907c397019782b160f2b4f0772bd40f2f004ff5f1be5411287` | Retrying | 1/5 | 2026-11-10T20:55:19.739853+00:00 | application: Invalid application metadata: Invalid file |
 | 2026.2-RC1 | 262.10968.569 | eap | `macM1` | `d6722c2b87eaa339381fcd3dd0b3f24e223002b1332f24e8bf5a4f0708dd8c3d` | Retrying | 1/5 | 2026-11-11T04:19:59.606463+00:00 | application: Invalid application metadata: Invalid file |
 | 2026.2-EAP1 | 262.9437.166 | eap | `macM1` | `a2d8254edfc93db8cad9adf4db8b0a47d1cb7240965d449115616e6868c453a5` | Retrying | 1/5 | 2026-11-11T14:38:49.648217+00:00 | application: Invalid application metadata: Invalid file |
-| 2026.2 | 262.11879.701 | release | `macM1` | `3bd01adf7cf04c51e6b3478a7f1370af7df511012ed7b87902755ad0e2806cc5` | Retrying | 0/5 | 2026-11-09T15:59:01.452119+00:00 | application: Invalid application metadata: Invalid file |
+| 2026.2 | 262.11879.701 | release | `macM1` | `3bd01adf7cf04c51e6b3478a7f1370af7df511012ed7b87902755ad0e2806cc5` | Retrying | 1/5 | 2026-12-08T18:48:45.646994+00:00 | application: Invalid application metadata: Invalid file |
 | 2026.1.3 | 261.27258.1247 | release | `macM1` | `cd1f3eaeb0bf1ebcb191c24e135c80aaff2f3b8a92787323bd81ae53e5a50bdb` | Retrying | 1/5 | 2026-12-03T07:49:46.283469+00:00 | application: Invalid application metadata: Invalid file |
 | 2026.1.3 | 261.27258.1247 | release | `mac` | `079da2b5dce46116e3c5e8825d588ed9335cf24f662f4e44b7f51ed4dbdaa994` | Retrying | 1/5 | 2026-12-03T07:50:10.436820+00:00 | application: Invalid application metadata: Invalid file |
 | 2026.1.2 | 261.27258.1085 | release | `macM1` | `d3097f8397da7e6409e01eaa5760d4f800440aaf90ac591fddf5d8ab0dcb79a7` | Retrying | 1/5 | 2026-11-10T20:55:29.380848+00:00 | application: Invalid application metadata: Invalid file |
@@ -272,21 +273,21 @@ To explicitly retry one product, run `python -m jetbrains_hashes sync --product 
 | 2020.3-EAP4 | 203.5981.851 | eap | `mac` | `e1429dd80105e62dbb6595baafc36d288373d9db0142bd2aa8ddf735e9aa283e` | Retrying | 1/5 | 2026-12-06T15:51:52.290651+00:00 | application: Invalid application metadata: Invalid file |
 | 2020.3-EAP3 | 203.5784.751 | eap | `mac` | `1757c161bc8dfccbc599a04643b274532b004ec2252c2d497c2be52a4982ff0b` | Retrying | 1/5 | 2026-12-06T15:52:34.277311+00:00 | application: Invalid application metadata: Invalid file |
 | 2020.3-EAP2 | 203.4818.546 | eap | `mac` | `f15b369b9d2b63e6850b873ac03636372c1506cd006eb39be392d2b1defb40e4` | Retrying | 1/5 | 2026-12-06T15:53:18.397418+00:00 | application: Invalid application metadata: Invalid file |
-| 2020.3-EAP1 | 203.4818.451 | eap | `mac` | `2a0ed3720b868b45f5bda61837d73ce87a9f87392ff0df2740f741e23cc59098` | Retrying | 0/5 | 2026-11-09T15:59:44.297810+00:00 | application: Invalid application metadata: Invalid file |
+| 2020.3-EAP1 | 203.4818.451 | eap | `mac` | `2a0ed3720b868b45f5bda61837d73ce87a9f87392ff0df2740f741e23cc59098` | Retrying | 1/5 | 2026-12-08T18:49:31.528073+00:00 | application: Invalid application metadata: Invalid file |
 | 2020.3 | 203.5981.1014 | release | `mac` | `6973e0d3aab3ab2099d9512bd2a77d6e96692385f27d5d4f49b95fcfa4de279a` | Retrying | 1/5 | 2026-12-06T15:51:11.314764+00:00 | application: Invalid application metadata: Invalid file |
 | 2020.2.3 | 202.8194.1069 | release | `mac` | `43e72604518da881c8233c3ae89be4ce71a50169bdfd0b6a01ea4375bf8583be` | Retrying | 1/5 | 2026-12-06T15:52:13.196057+00:00 | application: Invalid application metadata: Invalid file |
-| 2020.2.2 | 202.7660.1015 | release | `mac` | `3a4327c976b3c5a058fe857dde4e03b0c58b4a854ea55d063dfdf2fe8199f7bc` | Retrying | 0/5 | 2026-11-09T08:43:35.444482+00:00 | application: Invalid application metadata: Invalid file |
-| 2020.2.1 | 202.7319.997 | release | `mac` | `9a8e2cb47f2a9414820f30c7d38c405688e8efcaef0c5c6f6b2cbd409544fdf2` | Retrying | 0/5 | 2026-11-09T08:44:05.382983+00:00 | application: Invalid application metadata: Invalid file |
-| 2020.2-RC1 | 202.6397.898 | eap | `mac` | `12bb245cd6d42172885e00fc406cf8c7cd92846415cec20c7abaed62faa36250` | Retrying | 0/5 | 2026-11-09T16:00:05.253739+00:00 | application: Invalid application metadata: Invalid file |
+| 2020.2.2 | 202.7660.1015 | release | `mac` | `3a4327c976b3c5a058fe857dde4e03b0c58b4a854ea55d063dfdf2fe8199f7bc` | Retrying | 1/5 | 2026-12-08T18:47:21.445895+00:00 | application: Invalid application metadata: Invalid file |
+| 2020.2.1 | 202.7319.997 | release | `mac` | `9a8e2cb47f2a9414820f30c7d38c405688e8efcaef0c5c6f6b2cbd409544fdf2` | Retrying | 1/5 | 2026-12-08T18:48:09.488695+00:00 | application: Invalid application metadata: Invalid file |
+| 2020.2-RC1 | 202.6397.898 | eap | `mac` | `12bb245cd6d42172885e00fc406cf8c7cd92846415cec20c7abaed62faa36250` | Retrying | 1/5 | 2026-12-08T18:49:53.522849+00:00 | application: Invalid application metadata: Invalid file |
 | 2020.2-EAP4 | 202.6397.798 | eap | `mac` | `96cb230cdb74447461f45e84ca7aa337048626039e0eff99d6af05fa6f28deb0` | Retrying | 0/5 | 2026-11-09T16:00:45.284845+00:00 | application: Invalid application metadata: Invalid file |
 | 2020.2-EAP3 | 202.6397.665 | eap | `mac` | `119bcc47d41fd09b3d43f00d675453a3cce7b4d3de95d900255c390e09e1a0e6` | Retrying | 0/5 | 2026-11-09T16:01:44.323159+00:00 | application: Invalid application metadata: Invalid file |
 | 2020.2-EAP2 | 202.4357.467 | eap | `mac` | `a1ff571713c9d7f666551886ffb3c963d36c1bcf2479a0c368c2d3833a2e5079` | Retrying | 0/5 | 2026-11-09T16:59:24.259385+00:00 | application: Invalid application metadata: Invalid file |
 | 2020.2-EAP1 | 202.4357.394 | eap | `mac` | `0f0aa9d5f9c65a5cba07013b6bd19a3d3e7ca8bf4ade428dc1a5c2a8f66ebb8f` | Retrying | 0/5 | 2026-11-09T16:59:48.317021+00:00 | application: Invalid application metadata: Invalid file |
-| 2020.2 | 202.6397.948 | release | `mac` | `d105e8cbe05145726e36893fafe2a42867c89bbfe85452486baeb94f1d213ffe` | Retrying | 0/5 | 2026-11-09T15:59:22.402487+00:00 | application: Invalid application metadata: Invalid file |
+| 2020.2 | 202.6397.948 | release | `mac` | `d105e8cbe05145726e36893fafe2a42867c89bbfe85452486baeb94f1d213ffe` | Retrying | 1/5 | 2026-12-08T18:49:09.493391+00:00 | application: Invalid application metadata: Invalid file |
 | 2020.1.7 | 201.8743.1619 | release | `mac` | `9c437387349601c0422907ccc4e43766ecc532fc1914c36de00afe55c823bd8e` | Retrying | 1/5 | 2026-12-06T15:52:56.330878+00:00 | application: Invalid application metadata: Invalid file |
-| 2020.1.6 | 201.8743.1572 | release | `mac` | `55044360483f6ccbad659718e905026c32d8734135a6961e1e5608085b3b8cf7` | Retrying | 0/5 | 2026-11-09T08:43:54.552993+00:00 | application: Invalid application metadata: Invalid file |
-| 2020.1.5 | 201.8743.1556 | release | `mac` | `b7869e079d7058e06d11f3500196a78c2fb38dd246dbe92698929b1ef9aff033` | Retrying | 0/5 | 2026-11-09T08:44:17.488124+00:00 | application: Invalid application metadata: Invalid file |
-| 2020.1.4 | 201.8743.1536 | release | `mac` | `76fa44e56d652ce55d017adc9a3ab1d6cf709a77759dcc52daa5f4126b801daa` | Retrying | 0/5 | 2026-11-09T16:00:24.277411+00:00 | application: Invalid application metadata: Invalid file |
+| 2020.1.6 | 201.8743.1572 | release | `mac` | `55044360483f6ccbad659718e905026c32d8734135a6961e1e5608085b3b8cf7` | Retrying | 1/5 | 2026-12-08T18:47:46.449802+00:00 | application: Invalid application metadata: Invalid file |
+| 2020.1.5 | 201.8743.1556 | release | `mac` | `b7869e079d7058e06d11f3500196a78c2fb38dd246dbe92698929b1ef9aff033` | Retrying | 1/5 | 2026-12-08T18:48:31.418878+00:00 | application: Invalid application metadata: Invalid file |
+| 2020.1.4 | 201.8743.1536 | release | `mac` | `76fa44e56d652ce55d017adc9a3ab1d6cf709a77759dcc52daa5f4126b801daa` | Retrying | 1/5 | 2026-12-08T18:50:16.405072+00:00 | application: Invalid application metadata: Invalid file |
 | 2020.1.3 | 201.8538.1503 | release | `mac` | `03ab31cf173456be36b55dfd2255ccbe2810f7452db82e88ac3f6a158eb2dc29` | Retrying | 0/5 | 2026-11-09T16:02:04.281396+00:00 | application: Invalid application metadata: Invalid file |
 | 2020.1.2 | 201.7846.1470 | release | `mac` | `2e9cd8bf4e343834dc54027c9bad83ae96f2f510dd8dd2777e82c8437904c702` | Retrying | 0/5 | 2026-11-09T16:59:39.833255+00:00 | application: Invalid application metadata: Invalid file |
 | 2020.1.1 | 201.7223.1434 | release | `mac` | `ca7033330a990ecb6d270dd1a693db3b6578a8f9aeb58fe34487599092663c50` | Retrying | 0/5 | 2026-11-09T16:59:56.385830+00:00 | application: Invalid application metadata: Invalid file |

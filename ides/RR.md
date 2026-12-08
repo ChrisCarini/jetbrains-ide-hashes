@@ -1,5 +1,7 @@
 | Version | Build version | Installer type | Installer SHA256 | Application SHA256 | Release date |
 | --- | --- | --- | --- | --- | --- |
+| 2026.3.2 | 263.8311.220 | `macM1` | `00004e44eb6e18888c75a05698a1c91bf4b67505687aaa9475634b05d6228b1c` | `d4ab7efeb0f1836842c3bde86e6465594bd7cedcbd4da40c140a3de3406b53d8` | 2026-12-08 |
+| 2026.3.2 | 263.8311.220 | `mac` | `cefac5046ddbc66c62640d7c65bd870966a12d89df74d0427ffb54dd45451235` | `35895840ef05112244a8af291b99a0b26501e1f932ddd8960b56824990b610df` | 2026-12-08 |
 | 2026.3.1.1 | 263.7307.349 | `macM1` | `be0dd18264f271e94f7f2c8d5ca262fb6f87c70db53eb4082852cb503fd2cea3` | `dfeaec609265747ff84acae2543a7396123bf9deabbd02d79de2383570e7e38b` | 2026-11-24 |
 | 2026.3.1.1 | 263.7307.349 | `mac` | `7a4c7916bd9db7de79c572f1b03b73539a45ac694bb7332085c6616be3074196` | `4572fa3e5b7b70132eb67d13babc5b1a9854cc7bd257371c652e7d0eb0e9a813` | 2026-11-24 |
 | 2026.3.1 | 263.7307.313 | `macM1` | `05fd0fe955df291c6779a2f4a400f3e255acb70e9e3c5039ad7a02998c4500b8` | `9348ecbc155da58a1aab7d148e0a4bcd8f07e2cc60cf19025e62dfa0342f527c` | 2026-11-16 |
@@ -326,7 +328,7 @@
 
 Product: **RustRover** (`RR`). [Machine-readable history](../data/RR.json).
 
-Installer hashes: **316/316**; application hashes: **316/316**; not advertised: **0**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **318/318**; application hashes: **318/318**; not advertised: **0**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 

@@ -1,5 +1,7 @@
 | Version | Build version | Installer type | Installer SHA256 | Application SHA256 | Release date |
 | --- | --- | --- | --- | --- | --- |
+| 2026.3.1 | 263.8311.213 | `macM1` | `94343ebd17e301099b3d3e8f6705eb2e482da955629055194c509d12177a817a` | Pending | 2026-12-08 |
+| 2026.3.1 | 263.8311.213 | `mac` | `6ef32f8b1c353006b69796340e283d04bea3e842163c742974e9e3a32f9bee26` | Pending | 2026-12-08 |
 | 2026.3.0.1 | 263.7307.348 | `macM1` | `eb2dd5712388dae74602d3c5725b4cb8d7f10187d010fc3e10f4b844255d316c` | `3168c41f0fdcb2783b167a1f26df3aa85e941020a5edd5d1d4dd1ca0e0009b1b` | 2026-11-24 |
 | 2026.3.0.1 | 263.7307.348 | `mac` | `f1e9383d79d66dddd5e64e154c85b9fed87ad3b370b18aafd90be2e6a53a34f4` | `e5aa67d6975fad62971005b5dc926441d87fe7b48a9d63a34eed8fc2d43f85d3` | 2026-11-24 |
 | 2026.3 | 263.7307.202 | `macM1` | `d333faf67126b1c178e58f1b428931d4b400bff6fd6f254251f00e5442a09477` | `19508d17188911001aa50232881fda31560121c3a5e5430d74119ea09e9c166d` | 2026-11-05 |
@@ -692,7 +694,7 @@
 
 Product: **WebStorm** (`WS`). [Machine-readable history](../data/WS.json).
 
-Installer hashes: **682/682**; application hashes: **682/682**; not advertised: **196**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **684/684**; application hashes: **682/684**; not advertised: **196**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 
