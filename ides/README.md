@@ -22,7 +22,7 @@ Each product page starts with released versions, followed by every other API cha
 | [MPS](MPS.md) | `MPS` | 285/285 | 0/285 | 235 | 0 |
 | [MPS IntelliJ IDEA plugin](MPSIIP.md) | `MPSIIP` | 0/0 | 0/0 | 198 | 0 |
 | [PhpStorm](PS.md) | `PS` | 695/695 | 693/695 | 165 | 2 |
-| [PhpStorm Light](PSL.md) | `PSL` | 12/12 | 12/12 | 0 | 0 |
+| [PhpStorm Light](PSL.md) | `PSL` | 14/14 | 14/14 | 0 | 0 |
 | [PyCharm](PCP.md) | `PCP` | 627/627 | 626/627 | 239 | 1 |
 | [PyCharm Community Edition](PCC.md) | `PCC` | 464/464 | 464/464 | 232 | 0 |
 | [ReSharper for Visual Studio Code](VSCRS.md) | `VSCRS` | 0/0 | 0/0 | 62 | 0 |
