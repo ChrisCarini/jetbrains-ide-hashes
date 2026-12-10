@@ -356,6 +356,8 @@
 
 | Version | Build version | Installer type | Installer SHA256 | Application SHA256 | Release date |
 | --- | --- | --- | --- | --- | --- |
+| 2026.3.2 <sub>eap</sub> | 263.9005.32 | `macM1` | `d6a86805e5df593d1843db7251aa4c47c4fbb311432d4e1ac7b0a84378d7decc` | Pending | 2026-12-10 |
+| 2026.3.2 <sub>eap</sub> | 263.9005.32 | `mac` | `b0d6829fe1c7b34cb42d3d50707f76587e06f4d2f273156dbd16fd56b293b1bc` | Pending | 2026-12-10 |
 | 2026.3.1 <sub>rc</sub> | 263.8311.111 | `macM1` | `063f03688b15164af6b7dc8a7db7c26d2cca2f156e72a58aa4d43b4a4a267a39` | `a7ba5458cfa5780e98efd9789b47efdc63a94b663aab7512cabf95e58ed66423` | 2026-11-27 |
 | 2026.3.1 <sub>rc</sub> | 263.8311.111 | `mac` | `de5a1b36463b65d12ac57e104c7a038b32ae9a789b7ba3eb7b2137e756b90963` | `f5f3ffe2d62d997b82010a653cc176430b3844e36ed37f0d5d38d04942a7066f` | 2026-11-27 |
 | 2026.3.1 <sub>eap</sub> | 263.8311.42 | `macM1` | `7d85a9e1c9f7c9c60a8598254d5cafdb97186c2ec5436a1ae9e4478c4306f572` | `076290fd82d00d96de041337c2590648821da3d835ef818e4474fecc4acd85ec` | 2026-11-20 |
@@ -705,7 +707,7 @@
 
 Product: **PhpStorm** (`PS`). [Machine-readable history](../data/PS.json).
 
-Installer hashes: **695/695**; application hashes: **693/695**; not advertised: **165**; quarantined: **2**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **697/697**; application hashes: **693/697**; not advertised: **165**; quarantined: **2**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 

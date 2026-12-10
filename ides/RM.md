@@ -353,6 +353,8 @@
 
 | Version | Build version | Installer type | Installer SHA256 | Application SHA256 | Release date |
 | --- | --- | --- | --- | --- | --- |
+| 2026.3.2 <sub>eap</sub> | 263.9005.26 | `macM1` | `b10fb17f82b7b82d276c3450b33a60308577ca9435335567072ba57d81d14e18` | `b921253f1f523d2fb31464d6f1ddb0dba2a2247b197b527357222fe0aa07b04a` | 2026-12-10 |
+| 2026.3.2 <sub>eap</sub> | 263.9005.26 | `mac` | `9541ab5e9ec838fca687437ed2785d229b7c8708633f231449b8f518957b23e4` | `e6c75f49e9a783ac828531423175fa1fc6c0dc1168766ab94aaf52d80b8ec415` | 2026-12-10 |
 | 2026.3.1 <sub>rc</sub> | 263.8311.104 | `macM1` | `bc383d6d0950971a69cd94efb93f487f5144c3f71d1bf44d8aca9ce06832fbec` | `a03c5dfcf08fe6c67f03b9d0177db0dc607e35f57f7887b5ed9e0948f4883b24` | 2026-11-26 |
 | 2026.3.1 <sub>rc</sub> | 263.8311.104 | `mac` | `ad96d6cdc600b116505b4f8152c69bc437b60c92e591ddaf55ff655d1da0d08e` | `2f7c3e92abf1bc5ca0ae1aaceccb14dea1be17763a21a44a240a8d4c0d3a1efd` | 2026-11-26 |
 | 2026.3.1 <sub>eap</sub> | 263.8311.31 | `macM1` | `e8b81560959106ce0b8483904c30301e9737acb9249456f9dfc2ac1315ce150b` | `bc8f6e69c7616bf18adc90cda6f20019e55e752e976e12244d39f8f6724031be` | 2026-11-23 |
@@ -708,7 +710,7 @@
 
 Product: **RubyMine** (`RM`). [Machine-readable history](../data/RM.json).
 
-Installer hashes: **698/698**; application hashes: **698/698**; not advertised: **176**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **700/700**; application hashes: **700/700**; not advertised: **176**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 

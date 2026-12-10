@@ -141,6 +141,8 @@
 
 | Version | Build version | Installer type | Installer SHA256 | Application SHA256 | Release date |
 | --- | --- | --- | --- | --- | --- |
+| 2026.3.2 <sub>eap</sub> | 263.9005.21 | `macM1` | `0b0c07228625d7e2e52ab9cc47af137a2594cf3aa49cc3c497614416b0740e52` | Pending | 2026-12-10 |
+| 2026.3.2 <sub>eap</sub> | 263.9005.21 | `mac` | `5ea3ae0253553322ecd8c2b7294492798b4bf98af0b08664bffc544d1680b570` | Pending | 2026-12-10 |
 | 2026.3.1 <sub>rc</sub> | 263.8311.70 | `macM1` | `064b7d4c06e7b6f1f3c33a3d43a0d798d443dce5418b507ee099847eeadcc94c` | `009a8eb8e909c928cbd223cff54169334e04ec7e5122581d668442f033474002` | 2026-11-27 |
 | 2026.3.1 <sub>rc</sub> | 263.8311.70 | `mac` | `cdd5ad24f7ea09b64f07d9f0dee568c58914e26a3e9d393adc0b02c241628543` | `8bf4ac612eae03b50ab54a19b8e0e8aea9d6a8bc6a7cdd29cca15a38c7f06123` | 2026-11-27 |
 | 2026.3.1 <sub>eap</sub> | 263.8311.13 | `macM1` | `ae59deb1d0a2e6371e0b8e96c0db2f359f05691d7c09339b6e355a4d9380c6e5` | `12e48bf88be78b4f530ecd1208ae462e99c1373aac5b7cb75afbfd4bf392b316` | 2026-11-20 |
@@ -328,7 +330,7 @@
 
 Product: **Gateway** (`GW`). [Machine-readable history](../data/GW.json).
 
-Installer hashes: **318/318**; application hashes: **318/318**; not advertised: **0**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **320/320**; application hashes: **318/320**; not advertised: **0**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 

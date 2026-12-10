@@ -330,6 +330,8 @@
 
 | Version | Build version | Installer type | Installer SHA256 | Application SHA256 | Release date |
 | --- | --- | --- | --- | --- | --- |
+| 2026.3.2 <sub>eap</sub> | 263.9005.22 | `macM1` | `241110114690b8f253da2b125ea4654ed5a7431476258e2d7ffba0abe10d62ee` | Pending | 2026-12-10 |
+| 2026.3.2 <sub>eap</sub> | 263.9005.22 | `mac` | `6ed78aa1fede78ecb06be6103cf15320880ecd9ad70bedaa533623599fb822e2` | Pending | 2026-12-10 |
 | 2026.3.1 <sub>rc</sub> | 263.8311.100 | `macM1` | `b86365a9ffd02ed9d1184c20c756864f7d0baec315b6a7a500338ecdbca098ef` | `ae9ec3e8084d84d7af6f83bda62b1ccdc17581173e309bfb234c34e0d396c8fc` | 2026-11-26 |
 | 2026.3.1 <sub>rc</sub> | 263.8311.100 | `mac` | `21823e3909c6641bfccefefa183401d1207689428c812fa0e00084527753d1a1` | `0676a43395441ef3609eb7e3cd8fa631b4524afa9d59feaf85b0346a5cbf8fcc` | 2026-11-26 |
 | 2026.3.1 <sub>eap</sub> | 263.8311.30 | `macM1` | `6740288e8c498170cc9c02584ea3ee5569b0d04d0e9a7fe8f59907c16595beda` | `a0c4deebad17e9c796e89e134c045c24cd9b2920803756d846a38ff54a833a14` | 2026-11-20 |
@@ -689,7 +691,7 @@
 
 Product: **IntelliJ IDEA** (`IIU`). [Machine-readable history](../data/IIU.json).
 
-Installer hashes: **679/679**; application hashes: **679/679**; not advertised: **267**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **681/681**; application hashes: **679/681**; not advertised: **267**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 

@@ -14,20 +14,20 @@ Each product page starts with released versions, followed by every other API cha
 | [Datalore](DL.md) | `DL` | 0/0 | 0/0 | 2 | 0 |
 | [Datalore Enterprise](DLE.md) | `DLE` | 0/0 | 0/0 | 94 | 0 |
 | [DataSpell](DS.md) | `DS` | 248/248 | 246/248 | 0 | 2 |
-| [Gateway](GW.md) | `GW` | 318/318 | 318/318 | 0 | 0 |
+| [Gateway](GW.md) | `GW` | 320/320 | 318/320 | 0 | 0 |
 | [GoLand](GO.md) | `GO` | 552/552 | 552/552 | 72 | 0 |
-| [IntelliJ IDEA](IIU.md) | `IIU` | 679/679 | 679/679 | 267 | 0 |
+| [IntelliJ IDEA](IIU.md) | `IIU` | 681/681 | 679/681 | 267 | 0 |
 | [IntelliJ IDEA Community Edition](IIC.md) | `IIC` | 523/523 | 522/523 | 267 | 1 |
 | [JetBrains AI Assistant for Visual Studio Code](VSCAI.md) | `VSCAI` | 0/0 | 0/0 | 38 | 0 |
 | [MPS](MPS.md) | `MPS` | 285/285 | 0/285 | 235 | 0 |
 | [MPS IntelliJ IDEA plugin](MPSIIP.md) | `MPSIIP` | 0/0 | 0/0 | 198 | 0 |
-| [PhpStorm](PS.md) | `PS` | 695/695 | 693/695 | 165 | 2 |
+| [PhpStorm](PS.md) | `PS` | 697/697 | 693/697 | 165 | 2 |
 | [PhpStorm Light](PSL.md) | `PSL` | 14/14 | 14/14 | 0 | 0 |
 | [PyCharm](PCP.md) | `PCP` | 627/627 | 626/627 | 239 | 1 |
 | [PyCharm Community Edition](PCC.md) | `PCC` | 464/464 | 464/464 | 232 | 0 |
 | [ReSharper for Visual Studio Code](VSCRS.md) | `VSCRS` | 0/0 | 0/0 | 62 | 0 |
 | [Rider](RD.md) | `RD` | 471/471 | 471/471 | 71 | 0 |
-| [RubyMine](RM.md) | `RM` | 698/698 | 698/698 | 176 | 0 |
+| [RubyMine](RM.md) | `RM` | 700/700 | 700/700 | 176 | 0 |
 | [RustRover](RR.md) | `RR` | 318/318 | 318/318 | 0 | 0 |
-| [WebStorm](WS.md) | `WS` | 684/684 | 682/684 | 196 | 0 |
+| [WebStorm](WS.md) | `WS` | 684/684 | 684/684 | 196 | 0 |
 | [Youtrack Workflow Editor](YTWE.md) | `YTWE` | 1/1 | 0/1 | 1 | 1 |
