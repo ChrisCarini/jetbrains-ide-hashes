@@ -1,5 +1,7 @@
 | Version | Build version | Installer type | Installer SHA256 | Application SHA256 | Release date |
 | --- | --- | --- | --- | --- | --- |
+| 2026.1.3.3 | 261.27258.215 | `macM1` | `1e95dd3725869e4497f1f667ad1a5d575920871cc64db2d723b5811fdc5bd95b` | `eee0076ee1ac0b5db281d4b8b94e9c3866ac36bbe1b7a2762d445830765d1aa0` | 2026-12-17 |
+| 2026.1.3.3 | 261.27258.215 | `mac` | `41060da49eb8743ce2714b45001abf4952c275efcb10bf1059a972675d5cc3e7` | `48292aebd6d0dbf8162a7e772f072c14bfeed6540352aa3156dd0f69bfe8859c` | 2026-12-17 |
 | 2026.1.3.2 | 261.27258.166 | `macM1` | `f8dc96e1ad4035219fa3195f2c633ae6b2c35cca8675371f93c83655e26f159e` | `eff8bb36404bded71060adae933920db5e33e093e92ae56e4feffa8b0213c053` | 2026-11-24 |
 | 2026.1.3.2 | 261.27258.166 | `mac` | `f0f7d290ebaf2a42885ae7268fe84ce92e070d7e14b9763dc0a111b47daa1a12` | `b16ac641729bee889e0739bd23f68809469ce4e43dd013b0162d11ec83bc2e4b` | 2026-11-24 |
 | 2026.1.3.1 | 261.27258.145 | `macM1` | `a90f60a8ad88e37c44aec0cc770994dc5271b9a467696b29dfa1ec31e415fd99` | `19b38e85b8f9723e8385ac0d74b7dbde8e0d383f1c9dbdaa38c6ee16666ebb3a` | 2026-10-30 |
@@ -258,7 +260,7 @@
 
 Product: **DataSpell** (`DS`). [Machine-readable history](../data/DS.json).
 
-Installer hashes: **248/248**; application hashes: **246/248**; not advertised: **0**; quarantined: **2**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **250/250**; application hashes: **248/250**; not advertised: **0**; quarantined: **2**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 

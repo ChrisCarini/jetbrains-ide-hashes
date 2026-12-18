@@ -2,6 +2,8 @@
 | --- | --- | --- | --- | --- | --- |
 | 2025.3 | 253.28294.336 | `macM1` | `aa6770f7b336aa9afe43f946d5f34627c1679bdc990e52c09e4d8098d54ab785` | `35d07bdd479ded1ec7b806a02590b0f501d3fc5c30f8175311661c922b6a0bb0` | 2025-12-08 |
 | 2025.3 | 253.28294.336 | `mac` | `e40a427311880bda6cf805c85426216bf45a6c1a6e7e91e3a5254c0baf4f68c7` | `0fc0fe933c3aa1b11c0e1bae5440da7c3d01d5b40024b32a842b02df12d7145d` | 2025-12-08 |
+| 2025.2.6.5 | 252.28539.186 | `macM1` | `72b6db504d56fc2215908800fe24be682a9d43d73e9dcd5df23dd95ba50862ad` | `6aa8df3409d847de9e5a7fc445639189cc38c519fe76f1763233311b526a3be9` | 2026-12-17 |
+| 2025.2.6.5 | 252.28539.186 | `mac` | `09e3747df8f8823c195b92377cd023275bb7c32af9d1dae95adcdb910a1e01db` | `a8fa35c0321e36e779e7c3333d041732f0df58cfbce85844494db44a0a1bb74e` | 2026-12-17 |
 | 2025.2.6.4 | 252.28539.168 | `macM1` | `06d09c2d0ffdd424c028d9c80428722d637adc35b507bcd2989bd3b2c7586ddf` | `166e62fe93889f51aefccbc3a7fceefddaeb84a89f158e65c8e30194ef2c37ca` | 2026-11-24 |
 | 2025.2.6.4 | 252.28539.168 | `mac` | `403d8a720fd6709f6639c25adc39b2326d61d4b6e7da35f0280fb4902dacf1a4` | `6f52cf379be9a76f5ad3b6dd7379b87b0dffafb74ed1b198c4d6eef109700c58` | 2026-11-24 |
 | 2025.2.6.3 | 252.28539.145 | `macM1` | `2bf29762dfe6e6d56aa148e81b776cfdebb2798ed644d2ce729b00d8e6354dfd` | `9da5df87ce87bba841f6c682664e6690dcaace9f9c8aa72d63694f375e6dab57` | 2026-10-30 |
@@ -474,7 +476,7 @@
 
 Product: **PyCharm Community Edition** (`PCC`). [Machine-readable history](../data/PCC.json).
 
-Installer hashes: **464/464**; application hashes: **464/464**; not advertised: **232**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **466/466**; application hashes: **466/466**; not advertised: **232**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 

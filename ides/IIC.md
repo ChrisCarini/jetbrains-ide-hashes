@@ -2,6 +2,8 @@
 | --- | --- | --- | --- | --- | --- |
 | 2025.3 | 253.28294.334 | `macM1` | `2146b7f5e33d8eab68d9147a15b6df11b3c07b3e6130f351c0b16069c2e6faed` | `e98751e64f4358465388307e08054404ec3306e4a10cfd1d71835695c587faa2` | 2025-12-08 |
 | 2025.3 | 253.28294.334 | `mac` | `00750ae1c1b90f8df8116bfcfdf498aec9ed0b19036d0eda025a3a9b89cb5d79` | `1c7c75f6fd553ee0d7fbfdc572ff2b15eaeb92a5d8609b20922126686c16dd91` | 2025-12-08 |
+| 2025.2.6.6 | 252.28539.187 | `macM1` | `e5e04be7cfc55768250ae98e0522210f457c879e30ba0b73255d63be6f486582` | `3514730ec4010a27f0e68f7909a7d0ddae7e36a56ffd3113a4ed06ee19eb4cf1` | 2026-12-17 |
+| 2025.2.6.6 | 252.28539.187 | `mac` | `b041ac5efd3808913c18054900bf31b4d956dbe9d973e24c84a3b404967fff4c` | `d9adfba2f88473989fe7f41ccd23d890613b82a01fe7e597213fd5f5953bb110` | 2026-12-17 |
 | 2025.2.6.5 | 252.28539.166 | `macM1` | `1d20d9aa3cf2c8a7ac5bfb3e030bc0170547abaf7a38347670f2e2c297ef588d` | `4221179f5b3c5eb324d2a4c8d05d6b5fdfd9b7c77b62b3cca96398545ec79884` | 2026-11-24 |
 | 2025.2.6.5 | 252.28539.166 | `mac` | `138ac90053374f52330b8723a11eb91c0ba2b22198ab9b48da364d879096d615` | `dfdbfc65e378e14a6fadbc4ee7615f821a9e7510d368a3a6cf31ccfafa50cbc7` | 2026-11-24 |
 | 2025.2.6.4 | 252.28539.149 | `macM1` | `2c1810113f0fcfc1347ed93d22ae6666dc1c82ec16a94b987de8795f21e9659d` | `24497b20b17553949687c73a0229203acf4de51bf2c0af2b9957c7fe76b294e6` | 2026-10-30 |
@@ -533,7 +535,7 @@
 
 Product: **IntelliJ IDEA Community Edition** (`IIC`). [Machine-readable history](../data/IIC.json).
 
-Installer hashes: **523/523**; application hashes: **522/523**; not advertised: **267**; quarantined: **1**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **525/525**; application hashes: **524/525**; not advertised: **267**; quarantined: **1**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 
