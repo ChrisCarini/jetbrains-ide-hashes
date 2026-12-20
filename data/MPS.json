@@ -8346,11 +8346,11 @@
       "app_version": "",
       "first_seen": "2026-11-04T01:26:02.356379+00:00",
       "current": true,
-      "last_attempt": "2026-11-16T16:10:45.951862+00:00",
+      "last_attempt": "2026-12-20T12:41:18.590587+00:00",
       "error_stage": "application",
       "error": "Invalid application metadata: Invalid file",
-      "consecutive_failures": 1,
-      "failure_updated_at": "2026-11-16T16:11:19.684581+00:00"
+      "consecutive_failures": 2,
+      "failure_updated_at": "2026-12-20T12:41:53.438521+00:00"
     },
     {
       "version": "2024.1.5",
@@ -8369,11 +8369,11 @@
       "app_version": "",
       "first_seen": "2026-11-04T01:26:02.356379+00:00",
       "current": true,
-      "last_attempt": "2026-11-16T16:10:09.663604+00:00",
+      "last_attempt": "2026-12-20T12:40:47.542133+00:00",
       "error_stage": "application",
       "error": "Invalid application metadata: Invalid file",
-      "consecutive_failures": 1,
-      "failure_updated_at": "2026-11-16T16:10:45.923176+00:00"
+      "consecutive_failures": 2,
+      "failure_updated_at": "2026-12-20T12:41:18.578117+00:00"
     },
     {
       "version": "2024.1.6",
@@ -8714,11 +8714,11 @@
       "app_version": "",
       "first_seen": "2026-11-04T01:26:02.356379+00:00",
       "current": true,
-      "last_attempt": "2026-11-15T14:12:13.607053+00:00",
+      "last_attempt": "2026-12-20T12:40:10.302809+00:00",
       "error_stage": "application",
       "error": "Invalid application metadata: Invalid file",
-      "consecutive_failures": 1,
-      "failure_updated_at": "2026-11-15T14:12:49.484126+00:00"
+      "consecutive_failures": 2,
+      "failure_updated_at": "2026-12-20T12:40:47.519589+00:00"
     },
     {
       "version": "2024.3.4",
@@ -8737,11 +8737,11 @@
       "app_version": "",
       "first_seen": "2026-11-04T01:26:02.356379+00:00",
       "current": true,
-      "last_attempt": "2026-11-15T14:11:37.655388+00:00",
+      "last_attempt": "2026-12-20T12:39:34.421480+00:00",
       "error_stage": "application",
       "error": "Invalid application metadata: Invalid file",
-      "consecutive_failures": 1,
-      "failure_updated_at": "2026-11-15T14:12:13.592848+00:00"
+      "consecutive_failures": 2,
+      "failure_updated_at": "2026-12-20T12:40:10.290983+00:00"
     },
     {
       "version": "2024.3.5",
@@ -8944,11 +8944,11 @@
       "app_version": "",
       "first_seen": "2026-11-04T01:26:02.356379+00:00",
       "current": true,
-      "last_attempt": "2026-11-15T14:10:58.939404+00:00",
+      "last_attempt": "2026-12-20T12:38:59.417799+00:00",
       "error_stage": "application",
       "error": "Invalid application metadata: Invalid file",
-      "consecutive_failures": 1,
-      "failure_updated_at": "2026-11-15T14:11:37.641892+00:00"
+      "consecutive_failures": 2,
+      "failure_updated_at": "2026-12-20T12:39:34.411199+00:00"
     },
     {
       "version": "2025.1.1",
@@ -8967,11 +8967,11 @@
       "app_version": "",
       "first_seen": "2026-11-04T01:26:02.356379+00:00",
       "current": true,
-      "last_attempt": "2026-11-15T14:10:22.476876+00:00",
+      "last_attempt": "2026-12-20T12:38:22.737487+00:00",
       "error_stage": "application",
       "error": "Invalid application metadata: Invalid file",
-      "consecutive_failures": 1,
-      "failure_updated_at": "2026-11-15T14:10:58.928511+00:00"
+      "consecutive_failures": 2,
+      "failure_updated_at": "2026-12-20T12:38:59.407035+00:00"
     },
     {
       "version": "2025.1.2",
@@ -9220,11 +9220,11 @@
       "app_version": "",
       "first_seen": "2026-11-04T01:26:02.356379+00:00",
       "current": true,
-      "last_attempt": "2026-11-16T16:11:58.601854+00:00",
+      "last_attempt": "2026-12-20T12:42:29.531024+00:00",
       "error_stage": "application",
       "error": "Invalid application metadata: Invalid file",
-      "consecutive_failures": 1,
-      "failure_updated_at": "2026-11-16T16:12:37.388410+00:00"
+      "consecutive_failures": 2,
+      "failure_updated_at": "2026-12-20T12:43:07.505776+00:00"
     },
     {
       "version": "2025.2",
@@ -9243,11 +9243,11 @@
       "app_version": "",
       "first_seen": "2026-11-04T01:26:02.356379+00:00",
       "current": true,
-      "last_attempt": "2026-11-16T16:11:19.714799+00:00",
+      "last_attempt": "2026-12-20T12:41:53.448456+00:00",
       "error_stage": "application",
       "error": "Invalid application metadata: Invalid file",
-      "consecutive_failures": 1,
-      "failure_updated_at": "2026-11-16T16:11:58.576841+00:00"
+      "consecutive_failures": 2,
+      "failure_updated_at": "2026-12-20T12:42:29.520376+00:00"
     },
     {
       "version": "2025.2-EAP1",
@@ -9381,11 +9381,11 @@
       "app_version": "",
       "first_seen": "2026-11-04T01:26:02.356379+00:00",
       "current": true,
-      "last_attempt": "2026-11-16T16:12:37.417215+00:00",
+      "last_attempt": "2026-12-20T12:43:07.519689+00:00",
       "error_stage": "application",
       "error": "Invalid application metadata: Invalid file",
-      "consecutive_failures": 1,
-      "failure_updated_at": "2026-11-16T16:13:17.364801+00:00"
+      "consecutive_failures": 2,
+      "failure_updated_at": "2026-12-20T12:43:45.418048+00:00"
     },
     {
       "version": "2025.2.1",
@@ -9404,11 +9404,11 @@
       "app_version": "",
       "first_seen": "2026-11-04T01:26:02.356379+00:00",
       "current": true,
-      "last_attempt": "2026-11-15T14:09:45.630069+00:00",
+      "last_attempt": "2026-12-20T12:37:45.291707+00:00",
       "error_stage": "application",
       "error": "Invalid application metadata: Invalid file",
-      "consecutive_failures": 1,
-      "failure_updated_at": "2026-11-15T14:10:22.459640+00:00"
+      "consecutive_failures": 2,
+      "failure_updated_at": "2026-12-20T12:38:22.717013+00:00"
     },
     {
       "version": "2025.2.1",
@@ -11964,7 +11964,7 @@
       "failure_updated_at": ""
     }
   ],
-  "catalog_fetched_at": "2026-12-19T12:28:58.621005+00:00",
+  "catalog_fetched_at": "2026-12-20T12:35:11.546896+00:00",
   "catalog_release_count": 260,
   "ignored_download_types": [
     "linux",
