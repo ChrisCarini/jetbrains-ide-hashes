@@ -1,5 +1,7 @@
 | Version | Build version | Installer type | Installer SHA256 | Application SHA256 | Release date |
 | --- | --- | --- | --- | --- | --- |
+| 2026.3.2.1 | 263.9005.122 | `macM1` | `d434f90249c8e5f1b807e98861880a214bb0a6cdbe53f84d27d2b1e8a5303ac4` | Pending | 2026-12-23 |
+| 2026.3.2.1 | 263.9005.122 | `mac` | `78a17cc18c27a6ad18997e8dd8bfd8b758937ac13475a0d9d66dd6f486ee62af` | Pending | 2026-12-23 |
 | 2026.3.2 | 263.9005.81 | `macM1` | `f73f7e8c72318acf4f5cc9f81de3d94a2375515dcc0c9bb7dd84886d52d993ae` | `aa69544b0a34bddc948c85c191791745e5dd0af95cb4eb6cb4de6d71e361cc15` | 2026-12-17 |
 | 2026.3.2 | 263.9005.81 | `mac` | `7a3f5cc7222e12d342baaa49a500576ea916519e7bfdedeb1db01f0cbcdd52bc` | `28250905bd1aed49cd6cb30d05ddb4811198fb8832884004af1f09139e001170` | 2026-12-17 |
 | 2026.3.1 | 263.8311.200 | `macM1` | `a693fb353911c37600dc3ade09982647b9092214c0be34540fd9cf357f1249a8` | `415a89a97219a1d3645e6d24d89af0328345b2c62350d77e611cea97cd403b97` | 2026-12-07 |
@@ -406,7 +408,7 @@
 
 Product: **CLion** (`CL`). [Machine-readable history](../data/CL.json).
 
-Installer hashes: **396/396**; application hashes: **396/396**; not advertised: **116**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
+Installer hashes: **398/398**; application hashes: **396/398**; not advertised: **116**; quarantined: **0**. [All collection failures](COLLECTION_FAILURES.md).
 
 Bold versions/builds have multiple observed build numbers for the same version and channel. `(repacked)` means multiple installer hashes were observed for the same version, build, channel, and installer type. History is retained even after entries disappear from the API.
 

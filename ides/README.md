@@ -8,7 +8,7 @@ Each product page starts with released versions, followed by every other API cha
 | --- | --- | --- | --- | --- | --- |
 | [Air](AIR.md) | `AIR` | 78/78 | 78/78 | 0 | 0 |
 | [AppCode](AC.md) | `AC` | 185/185 | 185/185 | 207 | 0 |
-| [CLion](CL.md) | `CL` | 396/396 | 396/396 | 116 | 0 |
+| [CLion](CL.md) | `CL` | 398/398 | 396/398 | 116 | 0 |
 | [CLion Nova](CLN.md) | `CLN` | 14/14 | 14/14 | 0 | 0 |
 | [DataGrip](DG.md) | `DG` | 412/412 | 409/412 | 86 | 3 |
 | [Datalore](DL.md) | `DL` | 0/0 | 0/0 | 2 | 0 |
@@ -25,9 +25,9 @@ Each product page starts with released versions, followed by every other API cha
 | [PhpStorm Light](PSL.md) | `PSL` | 14/14 | 14/14 | 0 | 0 |
 | [PyCharm](PCP.md) | `PCP` | 639/639 | 638/639 | 239 | 1 |
 | [PyCharm Community Edition](PCC.md) | `PCC` | 466/466 | 466/466 | 232 | 0 |
-| [ReSharper for Visual Studio Code](VSCRS.md) | `VSCRS` | 0/0 | 0/0 | 62 | 0 |
+| [ReSharper for Visual Studio Code](VSCRS.md) | `VSCRS` | 0/0 | 0/0 | 64 | 0 |
 | [Rider](RD.md) | `RD` | 477/477 | 477/477 | 71 | 0 |
-| [RubyMine](RM.md) | `RM` | 706/706 | 706/706 | 176 | 0 |
+| [RubyMine](RM.md) | `RM` | 708/708 | 706/708 | 176 | 0 |
 | [RustRover](RR.md) | `RR` | 324/324 | 324/324 | 0 | 0 |
 | [WebStorm](WS.md) | `WS` | 692/692 | 692/692 | 196 | 0 |
 | [Youtrack Workflow Editor](YTWE.md) | `YTWE` | 1/1 | 0/1 | 1 | 1 |
