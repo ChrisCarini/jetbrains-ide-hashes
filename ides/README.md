@@ -8,7 +8,7 @@ Each product page starts with released versions, followed by every other API cha
 | --- | --- | --- | --- | --- | --- |
 | [Air](AIR.md) | `AIR` | 78/78 | 78/78 | 0 | 0 |
 | [AppCode](AC.md) | `AC` | 185/185 | 185/185 | 207 | 0 |
-| [CLion](CL.md) | `CL` | 398/398 | 396/398 | 116 | 0 |
+| [CLion](CL.md) | `CL` | 398/398 | 398/398 | 116 | 0 |
 | [CLion Nova](CLN.md) | `CLN` | 14/14 | 14/14 | 0 | 0 |
 | [DataGrip](DG.md) | `DG` | 412/412 | 409/412 | 86 | 3 |
 | [Datalore](DL.md) | `DL` | 0/0 | 0/0 | 2 | 0 |
