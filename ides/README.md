@@ -26,7 +26,7 @@ Each product page starts with released versions, followed by every other API cha
 | [PyCharm](PCP.md) | `PCP` | 639/639 | 638/639 | 239 | 1 |
 | [PyCharm Community Edition](PCC.md) | `PCC` | 466/466 | 466/466 | 232 | 0 |
 | [ReSharper for Visual Studio Code](VSCRS.md) | `VSCRS` | 0/0 | 0/0 | 64 | 0 |
-| [Rider](RD.md) | `RD` | 477/477 | 477/477 | 71 | 0 |
+| [Rider](RD.md) | `RD` | 479/479 | 477/479 | 71 | 0 |
 | [RubyMine](RM.md) | `RM` | 708/708 | 708/708 | 176 | 0 |
 | [RustRover](RR.md) | `RR` | 324/324 | 324/324 | 0 | 0 |
 | [WebStorm](WS.md) | `WS` | 692/692 | 692/692 | 196 | 0 |
