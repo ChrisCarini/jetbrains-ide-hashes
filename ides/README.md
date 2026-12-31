@@ -19,7 +19,7 @@ Each product page starts with released versions, followed by every other API cha
 | [IntelliJ IDEA](IIU.md) | `IIU` | 691/691 | 691/691 | 267 | 0 |
 | [IntelliJ IDEA Community Edition](IIC.md) | `IIC` | 525/525 | 524/525 | 267 | 1 |
 | [JetBrains AI Assistant for Visual Studio Code](VSCAI.md) | `VSCAI` | 0/0 | 0/0 | 38 | 0 |
-| [MPS](MPS.md) | `MPS` | 285/285 | 0/285 | 235 | 0 |
+| [MPS](MPS.md) | `MPS` | 286/286 | 0/286 | 236 | 0 |
 | [MPS IntelliJ IDEA plugin](MPSIIP.md) | `MPSIIP` | 0/0 | 0/0 | 198 | 0 |
 | [PhpStorm](PS.md) | `PS` | 703/703 | 701/703 | 165 | 2 |
 | [PhpStorm Light](PSL.md) | `PSL` | 14/14 | 14/14 | 0 | 0 |
