@@ -481,10 +481,10 @@ These releases omitted the `downloads` field or had an empty `downloads` object 
 - 2024.3.2 / 243.24978.603 / `mac` (application; 2/5 identical failures): Invalid application metadata: Invalid file
 - 2024.3.1 / 243.24978.546 / `macM1` (application; 2/5 identical failures): Invalid application metadata: Invalid file
 - 2024.3.1 / 243.24978.546 / `mac` (application; 2/5 identical failures): Invalid application metadata: Invalid file
-- 2024.3-RC1 / 243.21565.368 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
-- 2024.3-RC1 / 243.21565.368 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
-- 2024.3-EAP1 / 243.21565.167 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
-- 2024.3-EAP1 / 243.21565.167 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
+- 2024.3-RC1 / 243.21565.368 / `macM1` (application; 2/5 identical failures): Invalid application metadata: Invalid file
+- 2024.3-RC1 / 243.21565.368 / `mac` (application; 2/5 identical failures): Invalid application metadata: Invalid file
+- 2024.3-EAP1 / 243.21565.167 / `macM1` (application; 2/5 identical failures): Invalid application metadata: Invalid file
+- 2024.3-EAP1 / 243.21565.167 / `mac` (application; 2/5 identical failures): Invalid application metadata: Invalid file
 - 2024.3 / 243.21565.447 / `macM1` (application; 2/5 identical failures): Invalid application metadata: Invalid file
 - 2024.3 / 243.21565.447 / `mac` (application; 2/5 identical failures): Invalid application metadata: Invalid file
 - 2024.1.6 / 241.19416.1452 / `macM1` (application; 2/5 identical failures): Invalid application metadata: Invalid file
@@ -497,8 +497,8 @@ These releases omitted the `downloads` field or had an empty `downloads` object 
 - 2024.1.3 / 241.19072.1291 / `mac` (application; 2/5 identical failures): Invalid application metadata: Invalid file
 - 2024.1.2 / 241.19072.1238 / `macM1` (application; 2/5 identical failures): Invalid application metadata: Invalid file
 - 2024.1.2 / 241.19072.1238 / `mac` (application; 2/5 identical failures): Invalid application metadata: Invalid file
-- 2024.1.1 / 241.19072.1155 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
-- 2024.1.1 / 241.19072.1155 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
+- 2024.1.1 / 241.19072.1155 / `macM1` (application; 2/5 identical failures): Invalid application metadata: Invalid file
+- 2024.1.1 / 241.19072.1155 / `mac` (application; 2/5 identical failures): Invalid application metadata: Invalid file
 - 2024.1-RC1 / 241.18034.990 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2024.1-RC1 / 241.18034.990 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2024.1-EAP2 / 241.17011.787 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
@@ -509,8 +509,8 @@ These releases omitted the `downloads` field or had an empty `downloads` object 
 - 2024.1 / 241.18034.1093 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2023.3.3 / 233.15619.1160 / `macM1` (application; 2/5 identical failures): Invalid application metadata: Invalid file
 - 2023.3.3 / 233.15619.1160 / `mac` (application; 2/5 identical failures): Invalid application metadata: Invalid file
-- 2023.3.2 / 233.15619.1151 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
-- 2023.3.2 / 233.15619.1151 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
+- 2023.3.2 / 233.15619.1151 / `macM1` (application; 2/5 identical failures): Invalid application metadata: Invalid file
+- 2023.3.2 / 233.15619.1151 / `mac` (application; 2/5 identical failures): Invalid application metadata: Invalid file
 - 2023.3.1 / 233.13135.1068 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2023.3.1 / 233.13135.1068 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2023.3-RC1 / 233.13135.841 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
@@ -521,8 +521,8 @@ These releases omitted the `downloads` field or had an empty `downloads` object 
 - 2023.3 / 233.13135.979 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2023.2.3 / 232.10335.1075 / `macM1` (application; 2/5 identical failures): Invalid application metadata: Invalid file
 - 2023.2.3 / 232.10335.1075 / `mac` (application; 2/5 identical failures): Invalid application metadata: Invalid file
-- 2023.2.2 / 232.10335.1039 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
-- 2023.2.2 / 232.10335.1039 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
+- 2023.2.2 / 232.10335.1039 / `macM1` (application; 2/5 identical failures): Invalid application metadata: Invalid file
+- 2023.2.2 / 232.10335.1039 / `mac` (application; 2/5 identical failures): Invalid application metadata: Invalid file
 - 2023.2.1 / 232.10300.938 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2023.2.1 / 232.10300.938 / `mac` (application; 1/5 identical failures): Invalid application metadata: Invalid file
 - 2023.2-RC1 / 232.8660.663 / `macM1` (application; 1/5 identical failures): Invalid application metadata: Invalid file
